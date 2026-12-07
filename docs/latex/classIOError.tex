@@ -1,0 +1,76 @@
+\doxysection{Класс IOError}
+\hypertarget{classIOError}{}\label{classIOError}\index{IOError@{IOError}}
+
+
+Исключение ввода-\/вывода (ошибки работы с файлами).  
+
+
+
+
+{\ttfamily \#include $<$errors.\+h$>$}
+
+
+
+Граф наследования\+:IOError\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classIOError__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса IOError\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classIOError__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classIOError_a7f54cdc2296b988e47ef50d4c8583f7b}{IOError}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор исключения ввода-\/вывода. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Открытые члены унаследованные от \mbox{\hyperlink{classProgramError}{Program\+Error}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classProgramError_adb5d33c7a9de57599c230187cefab2b2}{Program\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор класса исключения. \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classProgramError_af358c6633bff8c7cb4c7cc2782873059}{what}} () const noexcept override
+\begin{DoxyCompactList}\small\item\em Возвращает текст сообщения об ошибке. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Дополнительные унаследованные члены}
+\doxysubsection*{Защищенные данные унаследованные от \mbox{\hyperlink{classProgramError}{Program\+Error}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classProgramError_ae7eb07dd3262d37dd656cd8f2701fe06}{message}}
+\begin{DoxyCompactList}\small\item\em Текст сообщения об ошибке \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Исключение ввода-\/вывода (ошибки работы с файлами). 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classIOError_a7f54cdc2296b988e47ef50d4c8583f7b}\label{classIOError_a7f54cdc2296b988e47ef50d4c8583f7b} 
+\index{IOError@{IOError}!IOError@{IOError}}
+\index{IOError@{IOError}!IOError@{IOError}}
+\doxysubsubsection{\texorpdfstring{IOError()}{IOError()}}
+{\footnotesize\ttfamily IOError\+::\+IOError (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Конструктор исключения ввода-\/вывода. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em msg} & Описание ошибки. \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{errors_8h}{errors.\+h}}\item 
+\mbox{\hyperlink{errors_8cpp}{errors.\+cpp}}\end{DoxyCompactItemize}

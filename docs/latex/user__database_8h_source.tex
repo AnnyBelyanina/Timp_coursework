@@ -1,0 +1,21 @@
+\doxysection{user\+\_\+database.\+h}
+\hypertarget{user__database_8h_source}{}\label{user__database_8h_source}\mbox{\hyperlink{user__database_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classUserDatabase}{UserDatabase}}\{}
+\DoxyCodeLine{00021\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00022\ \ \ \ \ std::string\ \mbox{\hyperlink{classUserDatabase_a7b1dcb1c0c3e160e5758b89b28047091}{filename}};\ }
+\DoxyCodeLine{00023\ \ \ \ \ std::map<std::string,\ std::string>\ \mbox{\hyperlink{classUserDatabase_a68c8cbf55dc4cb6bd58ed71d816baaca}{users}};\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classUserDatabase}{UserDatabase}}(\textcolor{keyword}{const}\ std::string\&\ fname);}
+\DoxyCodeLine{00030\ \ \ \ \ }
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classUserDatabase_a3ee4ae3041c477115c806f306e177d1e}{load}}();}
+\DoxyCodeLine{00038\ \ \ \ \ }
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classUserDatabase_af247e394a4bcde901eb34350bad5aec0}{findUser}}(\textcolor{keyword}{const}\ std::string\&\ login,\ std::string\&\ outPassword)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00047\ \};}
+
+\end{DoxyCode}

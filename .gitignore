@@ -18,5 +18,4 @@ test.log
 load.log
 functional_test.log
 
-# Сгенерированная документация Doxygen
-docs/
+

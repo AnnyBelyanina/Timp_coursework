@@ -1,0 +1,38 @@
+\doxysection{errors.\+h}
+\hypertarget{errors_8h_source}{}\label{errors_8h_source}\mbox{\hyperlink{errors_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <exception>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classProgramError}{ProgramError}}\ :\ \textcolor{keyword}{public}\ std::exception\ \{}
+\DoxyCodeLine{00021\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00022\ \ \ \ \ std::string\ \mbox{\hyperlink{classProgramError_ae7eb07dd3262d37dd656cd8f2701fe06}{message}};\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{classProgramError}{ProgramError}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ \mbox{\hyperlink{classProgramError_af358c6633bff8c7cb4c7cc2782873059}{what}}()\ const\ noexcept\ override;}
+\DoxyCodeLine{00034\ \};}
+\DoxyCodeLine{00036\ class\ \mbox{\hyperlink{classIOError}{IOError}}\ :\ public\ \mbox{\hyperlink{classProgramError}{ProgramError}}\ \{}
+\DoxyCodeLine{00037\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00042\ \ \ \ \ \mbox{\hyperlink{classIOError}{IOError}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00043\ \};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00046\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classInterfaceError}{InterfaceError}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classProgramError}{ProgramError}}\ \{}
+\DoxyCodeLine{00047\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00052\ \ \ \ \ \mbox{\hyperlink{classInterfaceError}{InterfaceError}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00053\ \};}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00056\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classNetworkError}{NetworkError}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classProgramError}{ProgramError}}\ \{}
+\DoxyCodeLine{00057\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00062\ \ \ \ \ \mbox{\hyperlink{classNetworkError}{NetworkError}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00063\ \};}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00066\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAuthError}{AuthError}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classProgramError}{ProgramError}}\ \{}
+\DoxyCodeLine{00067\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00072\ \ \ \ \ \mbox{\hyperlink{classAuthError}{AuthError}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00073\ \};}
+\DoxyCodeLine{00074\ }
+
+\end{DoxyCode}

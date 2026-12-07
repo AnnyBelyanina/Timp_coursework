@@ -1,0 +1,123 @@
+\doxysection{Класс User\+Database}
+\hypertarget{classUserDatabase}{}\label{classUserDatabase}\index{UserDatabase@{UserDatabase}}
+
+
+Класс базы данных пользователей.  
+
+
+
+
+{\ttfamily \#include $<$user\+\_\+database.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUserDatabase_a89bb1764af64b40eee2affbcecb67c54}{User\+Database}} (const std\+::string \&fname)
+\begin{DoxyCompactList}\small\item\em Конструктор класса. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUserDatabase_a3ee4ae3041c477115c806f306e177d1e}{load}} ()
+\begin{DoxyCompactList}\small\item\em Загрузка базы пользователей из файла. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classUserDatabase_af247e394a4bcde901eb34350bad5aec0}{find\+User}} (const std\+::string \&login, std\+::string \&out\+Password) const
+\begin{DoxyCompactList}\small\item\em Поиск пользователя по логину. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classUserDatabase_a7b1dcb1c0c3e160e5758b89b28047091}{filename}}
+\begin{DoxyCompactList}\small\item\em Имя файла базы данных \end{DoxyCompactList}\item 
+std\+::map$<$ std\+::string, std\+::string $>$ \mbox{\hyperlink{classUserDatabase_a68c8cbf55dc4cb6bd58ed71d816baaca}{users}}
+\begin{DoxyCompactList}\small\item\em Таблица пользователей (логин \+: пароль) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс базы данных пользователей. 
+
+Отвечает за чтение текстового файла с парами "{}логин\+:пароль"{} и хранение этих данных в памяти для последующего поиска. \begin{DoxyWarning}{Предупреждения}
+Некорректные строки в файле базы данных (без разделителя) игнорируются. 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classUserDatabase_a89bb1764af64b40eee2affbcecb67c54}\label{classUserDatabase_a89bb1764af64b40eee2affbcecb67c54} 
+\index{UserDatabase@{UserDatabase}!UserDatabase@{UserDatabase}}
+\index{UserDatabase@{UserDatabase}!UserDatabase@{UserDatabase}}
+\doxysubsubsection{\texorpdfstring{UserDatabase()}{UserDatabase()}}
+{\footnotesize\ttfamily User\+Database\+::\+User\+Database (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{fname }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em fname} & Имя файла базы данных для последующей загрузки. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classUserDatabase_af247e394a4bcde901eb34350bad5aec0}\label{classUserDatabase_af247e394a4bcde901eb34350bad5aec0} 
+\index{UserDatabase@{UserDatabase}!findUser@{findUser}}
+\index{findUser@{findUser}!UserDatabase@{UserDatabase}}
+\doxysubsubsection{\texorpdfstring{findUser()}{findUser()}}
+{\footnotesize\ttfamily bool User\+Database\+::find\+User (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login,  }\item[{std\+::string \&}]{out\+Password }\end{DoxyParamCaption}) const}
+
+
+
+Поиск пользователя по логину. 
+
+Выполняет поиск записи в загруженной таблице пользователей. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em login} & Логин клиента для поиска. \\
+\hline
+\mbox{\texttt{ out}}  & {\em out\+Password} & Пароль клиента (заполняется только при успешном поиске). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если пользователь найден; false в противном случае. 
+\end{DoxyReturn}
+\Hypertarget{classUserDatabase_a3ee4ae3041c477115c806f306e177d1e}\label{classUserDatabase_a3ee4ae3041c477115c806f306e177d1e} 
+\index{UserDatabase@{UserDatabase}!load@{load}}
+\index{load@{load}!UserDatabase@{UserDatabase}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily bool User\+Database\+::load (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Загрузка базы пользователей из файла. 
+
+Читает файл построчно, разделяя логин и пароль по символу \textquotesingle{}\+:\textquotesingle{}. \begin{DoxyReturn}{Возвращает}
+true при успешной загрузке файла. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classIOError}{IOError},если} & файл не найден или не может быть открыт. \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classUserDatabase_a7b1dcb1c0c3e160e5758b89b28047091}\label{classUserDatabase_a7b1dcb1c0c3e160e5758b89b28047091} 
+\index{UserDatabase@{UserDatabase}!filename@{filename}}
+\index{filename@{filename}!UserDatabase@{UserDatabase}}
+\doxysubsubsection{\texorpdfstring{filename}{filename}}
+{\footnotesize\ttfamily std\+::string User\+Database\+::filename\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Имя файла базы данных 
+
+\Hypertarget{classUserDatabase_a68c8cbf55dc4cb6bd58ed71d816baaca}\label{classUserDatabase_a68c8cbf55dc4cb6bd58ed71d816baaca} 
+\index{UserDatabase@{UserDatabase}!users@{users}}
+\index{users@{users}!UserDatabase@{UserDatabase}}
+\doxysubsubsection{\texorpdfstring{users}{users}}
+{\footnotesize\ttfamily std\+::map$<$std\+::string, std\+::string$>$ User\+Database\+::users\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Таблица пользователей (логин \+: пароль) 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{user__database_8h}{user\+\_\+database.\+h}}\item 
+\mbox{\hyperlink{user__database_8cpp}{user\+\_\+database.\+cpp}}\end{DoxyCompactItemize}

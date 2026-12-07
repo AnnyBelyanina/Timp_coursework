@@ -1,0 +1,101 @@
+\doxysection{Класс Program\+Error}
+\hypertarget{classProgramError}{}\label{classProgramError}\index{ProgramError@{ProgramError}}
+
+
+Базовый класс исключений программы.  
+
+
+
+
+{\ttfamily \#include $<$errors.\+h$>$}
+
+
+
+Граф наследования\+:Program\+Error\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classProgramError__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса Program\+Error\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classProgramError__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classProgramError_adb5d33c7a9de57599c230187cefab2b2}{Program\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор класса исключения. \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classProgramError_af358c6633bff8c7cb4c7cc2782873059}{what}} () const noexcept override
+\begin{DoxyCompactList}\small\item\em Возвращает текст сообщения об ошибке. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Защищенные данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classProgramError_ae7eb07dd3262d37dd656cd8f2701fe06}{message}}
+\begin{DoxyCompactList}\small\item\em Текст сообщения об ошибке \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Базовый класс исключений программы. 
+
+Все классы исключений наследуются от std\+::exception. Хранит текстовое сообщение об ошибке. 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classProgramError_adb5d33c7a9de57599c230187cefab2b2}\label{classProgramError_adb5d33c7a9de57599c230187cefab2b2} 
+\index{ProgramError@{ProgramError}!ProgramError@{ProgramError}}
+\index{ProgramError@{ProgramError}!ProgramError@{ProgramError}}
+\doxysubsubsection{\texorpdfstring{ProgramError()}{ProgramError()}}
+{\footnotesize\ttfamily Program\+Error\+::\+Program\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Конструктор класса исключения. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em msg} & Текст сообщения об ошибке. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classProgramError_af358c6633bff8c7cb4c7cc2782873059}\label{classProgramError_af358c6633bff8c7cb4c7cc2782873059} 
+\index{ProgramError@{ProgramError}!what@{what}}
+\index{what@{what}!ProgramError@{ProgramError}}
+\doxysubsubsection{\texorpdfstring{what()}{what()}}
+{\footnotesize\ttfamily const char \texorpdfstring{$\ast$}{*} Program\+Error\+::what (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [noexcept]}}
+
+
+
+Возвращает текст сообщения об ошибке. 
+
+\begin{DoxyReturn}{Возвращает}
+C-\/строка с описанием ошибки (переопределение метода std\+::exception\+::what). 
+\end{DoxyReturn}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classProgramError_ae7eb07dd3262d37dd656cd8f2701fe06}\label{classProgramError_ae7eb07dd3262d37dd656cd8f2701fe06} 
+\index{ProgramError@{ProgramError}!message@{message}}
+\index{message@{message}!ProgramError@{ProgramError}}
+\doxysubsubsection{\texorpdfstring{message}{message}}
+{\footnotesize\ttfamily std\+::string Program\+Error\+::message\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Текст сообщения об ошибке 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{errors_8h}{errors.\+h}}\item 
+\mbox{\hyperlink{errors_8cpp}{errors.\+cpp}}\end{DoxyCompactItemize}

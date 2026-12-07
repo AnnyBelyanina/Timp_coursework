@@ -1,0 +1,187 @@
+\doxysection{Класс Server}
+\hypertarget{classServer}{}\label{classServer}\index{Server@{Server}}
+
+
+Класс сервера.  
+
+
+
+
+{\ttfamily \#include $<$server.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classServer_a422682d4bf363737f602b502ce0cfaca}{Server}} (const \mbox{\hyperlink{structServerParams}{Server\+Params}} \&params)
+\begin{DoxyCompactList}\small\item\em Конструктор класса сервера. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}{\texorpdfstring{$\sim$}{\string~}\+Server}} ()
+\begin{DoxyCompactList}\small\item\em Деструктор класса сервера. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_a7eac07d2582fa01c2671362efa955b31}{start}} ()
+\begin{DoxyCompactList}\small\item\em Запуск сервера. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classServer_a26c39a526718763d7daa45e973a18bc3}{accept\+Client}} (int client\+Socket)
+\begin{DoxyCompactList}\small\item\em Обслуживание подключенного клиента. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classServer_a926c9dae229a62b6d33fdbb41dca6d82}{port}}
+\begin{DoxyCompactList}\small\item\em Номер порта для прослушивания ~\newline
+ \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classServer_a0e1f90d176dd31898b84088e6f4c1d87}{server\+Socket}}
+\begin{DoxyCompactList}\small\item\em Дескриптор серверного сокета \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classLogger}{Logger}} $>$ \mbox{\hyperlink{classServer_a4e856fb70269f4ca7b179b3a95b88c15}{log}}
+\begin{DoxyCompactList}\small\item\em Указатель на объект журнала работы \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classUserDatabase}{User\+Database}} $>$ \mbox{\hyperlink{classServer_af1d4382b3592848e059ab8c74db7e7d4}{db}}
+\begin{DoxyCompactList}\small\item\em Указатель на объект базы пользователей \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAuthenticator}{Authenticator}} $>$ \mbox{\hyperlink{classServer_abcdbd62dbe35c0eee342590179a834c1}{auth}}
+\begin{DoxyCompactList}\small\item\em Указатель на объект аутентификации \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classDataProcessor}{Data\+Processor}} $>$ \mbox{\hyperlink{classServer_ab64286adf2c925cc15d1648b946365eb}{processor}}
+\begin{DoxyCompactList}\small\item\em Указатель на объект обработки данных \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс сервера. 
+
+Координирует работу всех подсистем\+: аутентификации, обработки данных и сетевого взаимодействия. \begin{DoxyWarning}{Предупреждения}
+Сервер работает в однопоточном режиме и обслуживает клиентов по очереди. 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classServer_a422682d4bf363737f602b502ce0cfaca}\label{classServer_a422682d4bf363737f602b502ce0cfaca} 
+\index{Server@{Server}!Server@{Server}}
+\index{Server@{Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{Server()}{Server()}}
+{\footnotesize\ttfamily Server\+::\+Server (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structServerParams}{Server\+Params}} \&}]{params }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса сервера. 
+
+Инициализирует все подсистемы на основе переданных параметров. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em params} & Структура параметров сервера (порт, имена файлов и т.\+д.). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}\label{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6} 
+\index{Server@{Server}!````~Server@{\texorpdfstring{$\sim$}{\string~}Server}}
+\index{````~Server@{\texorpdfstring{$\sim$}{\string~}Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Server()}{\string~Server()}}
+{\footnotesize\ttfamily Server\+::\texorpdfstring{$\sim$}{\string~}\+Server (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Деструктор класса сервера. 
+
+Автоматически освобождает ресурсы всех подсистем и закрывает серверный сокет. 
+
+\doxysubsection{Методы}
+\Hypertarget{classServer_a26c39a526718763d7daa45e973a18bc3}\label{classServer_a26c39a526718763d7daa45e973a18bc3} 
+\index{Server@{Server}!acceptClient@{acceptClient}}
+\index{acceptClient@{acceptClient}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{acceptClient()}{acceptClient()}}
+{\footnotesize\ttfamily void Server\+::accept\+Client (\begin{DoxyParamCaption}\item[{int}]{client\+Socket }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Обслуживание подключенного клиента. 
+
+Выполняет аутентификацию, прием данных, вычисления и отправку результата. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em client\+Socket} & Дескриптор сокета подключенного клиента. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error}} & при ошибках сетевого обмена. \\
+\hline
+{\em \doxylink{classAuthError}{Auth\+Error}} & при ошибках аутентификации. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classServer_a7eac07d2582fa01c2671362efa955b31}\label{classServer_a7eac07d2582fa01c2671362efa955b31} 
+\index{Server@{Server}!start@{start}}
+\index{start@{start}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily void Server\+::start (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Запуск сервера. 
+
+Инициализирует сетевой сокет, начинает прослушивание порта и входит в цикл ожидания клиентов. 
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error}} & при ошибках создания или привязки сокета. \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classServer_abcdbd62dbe35c0eee342590179a834c1}\label{classServer_abcdbd62dbe35c0eee342590179a834c1} 
+\index{Server@{Server}!auth@{auth}}
+\index{auth@{auth}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{auth}{auth}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classAuthenticator}{Authenticator}}$>$ Server\+::auth\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Указатель на объект аутентификации 
+
+\Hypertarget{classServer_af1d4382b3592848e059ab8c74db7e7d4}\label{classServer_af1d4382b3592848e059ab8c74db7e7d4} 
+\index{Server@{Server}!db@{db}}
+\index{db@{db}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{db}{db}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classUserDatabase}{User\+Database}}$>$ Server\+::db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Указатель на объект базы пользователей 
+
+\Hypertarget{classServer_a4e856fb70269f4ca7b179b3a95b88c15}\label{classServer_a4e856fb70269f4ca7b179b3a95b88c15} 
+\index{Server@{Server}!log@{log}}
+\index{log@{log}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{log}{log}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classLogger}{Logger}}$>$ Server\+::log\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Указатель на объект журнала работы 
+
+\Hypertarget{classServer_a926c9dae229a62b6d33fdbb41dca6d82}\label{classServer_a926c9dae229a62b6d33fdbb41dca6d82} 
+\index{Server@{Server}!port@{port}}
+\index{port@{port}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{port}{port}}
+{\footnotesize\ttfamily int Server\+::port\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Номер порта для прослушивания ~\newline
+ 
+
+\Hypertarget{classServer_ab64286adf2c925cc15d1648b946365eb}\label{classServer_ab64286adf2c925cc15d1648b946365eb} 
+\index{Server@{Server}!processor@{processor}}
+\index{processor@{processor}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{processor}{processor}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classDataProcessor}{Data\+Processor}}$>$ Server\+::processor\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Указатель на объект обработки данных 
+
+\Hypertarget{classServer_a0e1f90d176dd31898b84088e6f4c1d87}\label{classServer_a0e1f90d176dd31898b84088e6f4c1d87} 
+\index{Server@{Server}!serverSocket@{serverSocket}}
+\index{serverSocket@{serverSocket}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{serverSocket}{serverSocket}}
+{\footnotesize\ttfamily int Server\+::server\+Socket\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Дескриптор серверного сокета 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{server_8h}{server.\+h}}\item 
+\mbox{\hyperlink{server_8cpp}{server.\+cpp}}\end{DoxyCompactItemize}

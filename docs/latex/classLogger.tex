@@ -1,0 +1,154 @@
+\doxysection{Класс Logger}
+\hypertarget{classLogger}{}\label{classLogger}\index{Logger@{Logger}}
+
+
+Класс журнала работы.  
+
+
+
+
+{\ttfamily \#include $<$logger.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLogger_ab6c2bedf95a6501b4a38886d5e27b343}{Logger}} (const std\+::string \&fname)
+\begin{DoxyCompactList}\small\item\em Конструктор класса журнала. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_a3b2e97470572358030fa427c649cf8d5}{log\+Info}} (const std\+::string \&message)
+\begin{DoxyCompactList}\small\item\em Запись информационного сообщения. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_a00cc5c454a6af6300e5457ae277897d9}{log\+Error}} (const std\+::string \&message)
+\begin{DoxyCompactList}\small\item\em Запись сообщения об ошибке. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classLogger_acb668a9e186a25fbaad2e4af6d1ed00a}{\texorpdfstring{$\sim$}{\string~}\+Logger}} ()
+\begin{DoxyCompactList}\small\item\em Деструктор класса. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classLogger_a3787886a32a1b5a7aa26f07ae6707cb6}{write\+Log}} (const std\+::string level, const std\+::string \&message)
+\begin{DoxyCompactList}\small\item\em Внутренний метод записи отформатированного сообщения в файл. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classLogger_a7d2eb96ffbb512b79834c8d7313c69b7}{filename}}
+\begin{DoxyCompactList}\small\item\em Имя файла журнала \end{DoxyCompactList}\item 
+std\+::ofstream \mbox{\hyperlink{classLogger_acc94bd19d6a022e574a5733c87fed67a}{log\+File}}
+\begin{DoxyCompactList}\small\item\em Поток для записи данных в файл журнала \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс журнала работы. 
+
+Запись сообщений с датой, временем и уровнем критичности в файл. \begin{DoxyWarning}{Предупреждения}
+Файл открывается в режиме дозаписи. 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classLogger_ab6c2bedf95a6501b4a38886d5e27b343}\label{classLogger_ab6c2bedf95a6501b4a38886d5e27b343} 
+\index{Logger@{Logger}!Logger@{Logger}}
+\index{Logger@{Logger}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{Logger()}{Logger()}}
+{\footnotesize\ttfamily Logger\+::\+Logger (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{fname }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса журнала. 
+
+Открывает указанный файл в режиме дозаписи и записывает стартовое сообщение о запуске журнала. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em fname} & Имя файла журнала. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::ios\+\_\+base\+::failure,если} & файл не может быть открыт для записи. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classLogger_acb668a9e186a25fbaad2e4af6d1ed00a}\label{classLogger_acb668a9e186a25fbaad2e4af6d1ed00a} 
+\index{Logger@{Logger}!````~Logger@{\texorpdfstring{$\sim$}{\string~}Logger}}
+\index{````~Logger@{\texorpdfstring{$\sim$}{\string~}Logger}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Logger()}{\string~Logger()}}
+{\footnotesize\ttfamily Logger\+::\texorpdfstring{$\sim$}{\string~}\+Logger (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Деструктор класса. 
+
+Автоматически закрывает файл журнала при уничтожении объекта. 
+
+\doxysubsection{Методы}
+\Hypertarget{classLogger_a00cc5c454a6af6300e5457ae277897d9}\label{classLogger_a00cc5c454a6af6300e5457ae277897d9} 
+\index{Logger@{Logger}!logError@{logError}}
+\index{logError@{logError}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{logError()}{logError()}}
+{\footnotesize\ttfamily void Logger\+::log\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message }\end{DoxyParamCaption})}
+
+
+
+Запись сообщения об ошибке. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em message} & Текст сообщения об ошибке. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classLogger_a3b2e97470572358030fa427c649cf8d5}\label{classLogger_a3b2e97470572358030fa427c649cf8d5} 
+\index{Logger@{Logger}!logInfo@{logInfo}}
+\index{logInfo@{logInfo}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{logInfo()}{logInfo()}}
+{\footnotesize\ttfamily void Logger\+::log\+Info (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message }\end{DoxyParamCaption})}
+
+
+
+Запись информационного сообщения. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em message} & Текст информационного сообщения. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classLogger_a3787886a32a1b5a7aa26f07ae6707cb6}\label{classLogger_a3787886a32a1b5a7aa26f07ae6707cb6} 
+\index{Logger@{Logger}!writeLog@{writeLog}}
+\index{writeLog@{writeLog}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{writeLog()}{writeLog()}}
+{\footnotesize\ttfamily void Logger\+::write\+Log (\begin{DoxyParamCaption}\item[{const std\+::string}]{level,  }\item[{const std\+::string \&}]{message }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Внутренний метод записи отформатированного сообщения в файл. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em level} & Уровень критичности сообщения (например, "{}\+INFO"{} или "{}\+ERROR"{}). \\
+\hline
+\mbox{\texttt{ in}}  & {\em message} & Текст сообщения для записи. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classLogger_a7d2eb96ffbb512b79834c8d7313c69b7}\label{classLogger_a7d2eb96ffbb512b79834c8d7313c69b7} 
+\index{Logger@{Logger}!filename@{filename}}
+\index{filename@{filename}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{filename}{filename}}
+{\footnotesize\ttfamily std\+::string Logger\+::filename\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Имя файла журнала 
+
+\Hypertarget{classLogger_acc94bd19d6a022e574a5733c87fed67a}\label{classLogger_acc94bd19d6a022e574a5733c87fed67a} 
+\index{Logger@{Logger}!logFile@{logFile}}
+\index{logFile@{logFile}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{logFile}{logFile}}
+{\footnotesize\ttfamily std\+::ofstream Logger\+::log\+File\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Поток для записи данных в файл журнала 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{logger_8h}{logger.\+h}}\item 
+\mbox{\hyperlink{logger_8cpp}{logger.\+cpp}}\end{DoxyCompactItemize}

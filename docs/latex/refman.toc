@@ -1,0 +1,157 @@
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{\numberline {1}Иерархический список классов}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Иерархия классов}{1}{section.1.1}%
+\contentsline {chapter}{\numberline {2}Алфавитный указатель классов}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Классы}{3}{section.2.1}%
+\contentsline {chapter}{\numberline {3}Список файлов}{5}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Файлы}{5}{section.3.1}%
+\contentsline {chapter}{\numberline {4}Классы}{7}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Класс Authenticator}{7}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Подробное описание}{8}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Конструктор(ы)}{8}{subsection.4.1.2}%
+\contentsline {subsubsection}{\numberline {4.1.2.1}Authenticator()}{8}{subsubsection.4.1.2.1}%
+\contentsline {subsection}{\numberline {4.1.3}Методы}{8}{subsection.4.1.3}%
+\contentsline {subsubsection}{\numberline {4.1.3.1}authenticate()}{8}{subsubsection.4.1.3.1}%
+\contentsline {subsubsection}{\numberline {4.1.3.2}calculateHash()}{9}{subsubsection.4.1.3.2}%
+\contentsline {subsection}{\numberline {4.1.4}Данные класса}{9}{subsection.4.1.4}%
+\contentsline {subsubsection}{\numberline {4.1.4.1}db}{9}{subsubsection.4.1.4.1}%
+\contentsline {section}{\numberline {4.2}Класс Auth\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Error}{9}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Подробное описание}{11}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Конструктор(ы)}{11}{subsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4.2.2.1}AuthError()}{11}{subsubsection.4.2.2.1}%
+\contentsline {section}{\numberline {4.3}Класс Communicator}{11}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Подробное описание}{12}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Конструктор(ы)}{12}{subsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.2.1}Communicator()}{12}{subsubsection.4.3.2.1}%
+\contentsline {subsubsection}{\numberline {4.3.2.2}$\sim $Communicator()}{12}{subsubsection.4.3.2.2}%
+\contentsline {subsection}{\numberline {4.3.3}Методы}{12}{subsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.3.1}close()}{12}{subsubsection.4.3.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.3.2}connect()}{13}{subsubsection.4.3.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.3.3}receive()}{13}{subsubsection.4.3.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.3.4}send()}{13}{subsubsection.4.3.3.4}%
+\contentsline {subsection}{\numberline {4.3.4}Данные класса}{14}{subsection.4.3.4}%
+\contentsline {subsubsection}{\numberline {4.3.4.1}socket}{14}{subsubsection.4.3.4.1}%
+\contentsline {section}{\numberline {4.4}Класс Data\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Processor}{14}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Подробное описание}{14}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Методы}{14}{subsection.4.4.2}%
+\contentsline {subsubsection}{\numberline {4.4.2.1}calculateMean()}{14}{subsubsection.4.4.2.1}%
+\contentsline {section}{\numberline {4.5}Класс Interface\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Error}{15}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Подробное описание}{16}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Конструктор(ы)}{16}{subsection.4.5.2}%
+\contentsline {subsubsection}{\numberline {4.5.2.1}InterfaceError()}{16}{subsubsection.4.5.2.1}%
+\contentsline {section}{\numberline {4.6}Класс IOError}{17}{section.4.6}%
+\contentsline {subsection}{\numberline {4.6.1}Подробное описание}{18}{subsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.6.2}Конструктор(ы)}{18}{subsection.4.6.2}%
+\contentsline {subsubsection}{\numberline {4.6.2.1}IOError()}{18}{subsubsection.4.6.2.1}%
+\contentsline {section}{\numberline {4.7}Класс Logger}{18}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Подробное описание}{19}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Конструктор(ы)}{19}{subsection.4.7.2}%
+\contentsline {subsubsection}{\numberline {4.7.2.1}Logger()}{19}{subsubsection.4.7.2.1}%
+\contentsline {subsubsection}{\numberline {4.7.2.2}$\sim $Logger()}{20}{subsubsection.4.7.2.2}%
+\contentsline {subsection}{\numberline {4.7.3}Методы}{20}{subsection.4.7.3}%
+\contentsline {subsubsection}{\numberline {4.7.3.1}logError()}{20}{subsubsection.4.7.3.1}%
+\contentsline {subsubsection}{\numberline {4.7.3.2}logInfo()}{20}{subsubsection.4.7.3.2}%
+\contentsline {subsubsection}{\numberline {4.7.3.3}writeLog()}{20}{subsubsection.4.7.3.3}%
+\contentsline {subsection}{\numberline {4.7.4}Данные класса}{21}{subsection.4.7.4}%
+\contentsline {subsubsection}{\numberline {4.7.4.1}filename}{21}{subsubsection.4.7.4.1}%
+\contentsline {subsubsection}{\numberline {4.7.4.2}logFile}{21}{subsubsection.4.7.4.2}%
+\contentsline {section}{\numberline {4.8}Класс Network\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Error}{21}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Подробное описание}{22}{subsection.4.8.1}%
+\contentsline {subsection}{\numberline {4.8.2}Конструктор(ы)}{22}{subsection.4.8.2}%
+\contentsline {subsubsection}{\numberline {4.8.2.1}NetworkError()}{22}{subsubsection.4.8.2.1}%
+\contentsline {section}{\numberline {4.9}Класс Program\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Error}{23}{section.4.9}%
+\contentsline {subsection}{\numberline {4.9.1}Подробное описание}{24}{subsection.4.9.1}%
+\contentsline {subsection}{\numberline {4.9.2}Конструктор(ы)}{24}{subsection.4.9.2}%
+\contentsline {subsubsection}{\numberline {4.9.2.1}ProgramError()}{24}{subsubsection.4.9.2.1}%
+\contentsline {subsection}{\numberline {4.9.3}Методы}{24}{subsection.4.9.3}%
+\contentsline {subsubsection}{\numberline {4.9.3.1}what()}{24}{subsubsection.4.9.3.1}%
+\contentsline {subsection}{\numberline {4.9.4}Данные класса}{25}{subsection.4.9.4}%
+\contentsline {subsubsection}{\numberline {4.9.4.1}message}{25}{subsubsection.4.9.4.1}%
+\contentsline {section}{\numberline {4.10}Класс Server}{25}{section.4.10}%
+\contentsline {subsection}{\numberline {4.10.1}Подробное описание}{26}{subsection.4.10.1}%
+\contentsline {subsection}{\numberline {4.10.2}Конструктор(ы)}{26}{subsection.4.10.2}%
+\contentsline {subsubsection}{\numberline {4.10.2.1}Server()}{26}{subsubsection.4.10.2.1}%
+\contentsline {subsubsection}{\numberline {4.10.2.2}$\sim $Server()}{26}{subsubsection.4.10.2.2}%
+\contentsline {subsection}{\numberline {4.10.3}Методы}{26}{subsection.4.10.3}%
+\contentsline {subsubsection}{\numberline {4.10.3.1}acceptClient()}{26}{subsubsection.4.10.3.1}%
+\contentsline {subsubsection}{\numberline {4.10.3.2}start()}{27}{subsubsection.4.10.3.2}%
+\contentsline {subsection}{\numberline {4.10.4}Данные класса}{27}{subsection.4.10.4}%
+\contentsline {subsubsection}{\numberline {4.10.4.1}auth}{27}{subsubsection.4.10.4.1}%
+\contentsline {subsubsection}{\numberline {4.10.4.2}db}{27}{subsubsection.4.10.4.2}%
+\contentsline {subsubsection}{\numberline {4.10.4.3}log}{27}{subsubsection.4.10.4.3}%
+\contentsline {subsubsection}{\numberline {4.10.4.4}port}{27}{subsubsection.4.10.4.4}%
+\contentsline {subsubsection}{\numberline {4.10.4.5}processor}{28}{subsubsection.4.10.4.5}%
+\contentsline {subsubsection}{\numberline {4.10.4.6}serverSocket}{28}{subsubsection.4.10.4.6}%
+\contentsline {section}{\numberline {4.11}Структура Server\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Params}{28}{section.4.11}%
+\contentsline {subsection}{\numberline {4.11.1}Подробное описание}{28}{subsection.4.11.1}%
+\contentsline {subsection}{\numberline {4.11.2}Данные класса}{28}{subsection.4.11.2}%
+\contentsline {subsubsection}{\numberline {4.11.2.1}databaseFile}{28}{subsubsection.4.11.2.1}%
+\contentsline {subsubsection}{\numberline {4.11.2.2}logFile}{29}{subsubsection.4.11.2.2}%
+\contentsline {subsubsection}{\numberline {4.11.2.3}port}{29}{subsubsection.4.11.2.3}%
+\contentsline {section}{\numberline {4.12}Класс User\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Database}{29}{section.4.12}%
+\contentsline {subsection}{\numberline {4.12.1}Подробное описание}{29}{subsection.4.12.1}%
+\contentsline {subsection}{\numberline {4.12.2}Конструктор(ы)}{29}{subsection.4.12.2}%
+\contentsline {subsubsection}{\numberline {4.12.2.1}UserDatabase()}{29}{subsubsection.4.12.2.1}%
+\contentsline {subsection}{\numberline {4.12.3}Методы}{30}{subsection.4.12.3}%
+\contentsline {subsubsection}{\numberline {4.12.3.1}findUser()}{30}{subsubsection.4.12.3.1}%
+\contentsline {subsubsection}{\numberline {4.12.3.2}load()}{30}{subsubsection.4.12.3.2}%
+\contentsline {subsection}{\numberline {4.12.4}Данные класса}{30}{subsection.4.12.4}%
+\contentsline {subsubsection}{\numberline {4.12.4.1}filename}{30}{subsubsection.4.12.4.1}%
+\contentsline {subsubsection}{\numberline {4.12.4.2}users}{31}{subsubsection.4.12.4.2}%
+\contentsline {section}{\numberline {4.13}Класс User\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}Interface}{31}{section.4.13}%
+\contentsline {subsection}{\numberline {4.13.1}Подробное описание}{32}{subsection.4.13.1}%
+\contentsline {subsection}{\numberline {4.13.2}Конструктор(ы)}{32}{subsection.4.13.2}%
+\contentsline {subsubsection}{\numberline {4.13.2.1}UserInterface()}{32}{subsubsection.4.13.2.1}%
+\contentsline {subsection}{\numberline {4.13.3}Методы}{32}{subsection.4.13.3}%
+\contentsline {subsubsection}{\numberline {4.13.3.1}getParams()}{32}{subsubsection.4.13.3.1}%
+\contentsline {subsubsection}{\numberline {4.13.3.2}parseArgs()}{32}{subsubsection.4.13.3.2}%
+\contentsline {subsubsection}{\numberline {4.13.3.3}showHelp()}{33}{subsubsection.4.13.3.3}%
+\contentsline {subsection}{\numberline {4.13.4}Данные класса}{33}{subsection.4.13.4}%
+\contentsline {subsubsection}{\numberline {4.13.4.1}params}{33}{subsubsection.4.13.4.1}%
+\contentsline {chapter}{\numberline {5}Файлы}{35}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Файл authenticator.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{35}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Подробное описание}{35}{subsection.5.1.1}%
+\contentsline {section}{\numberline {5.2}Файл authenticator.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{36}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Подробное описание}{37}{subsection.5.2.1}%
+\contentsline {section}{\numberline {5.3}authenticator.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{38}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Файл communicator.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{38}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Подробное описание}{38}{subsection.5.4.1}%
+\contentsline {section}{\numberline {5.5}Файл communicator.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{39}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Подробное описание}{40}{subsection.5.5.1}%
+\contentsline {section}{\numberline {5.6}communicator.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{40}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Файл data\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}processor.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{41}{section.5.7}%
+\contentsline {subsection}{\numberline {5.7.1}Подробное описание}{41}{subsection.5.7.1}%
+\contentsline {section}{\numberline {5.8}Файл data\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}processor.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{42}{section.5.8}%
+\contentsline {subsection}{\numberline {5.8.1}Подробное описание}{42}{subsection.5.8.1}%
+\contentsline {section}{\numberline {5.9}data\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}processor.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{43}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Файл errors.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{43}{section.5.10}%
+\contentsline {subsection}{\numberline {5.10.1}Подробное описание}{44}{subsection.5.10.1}%
+\contentsline {section}{\numberline {5.11}Файл errors.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{44}{section.5.11}%
+\contentsline {subsection}{\numberline {5.11.1}Подробное описание}{45}{subsection.5.11.1}%
+\contentsline {section}{\numberline {5.12}errors.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{45}{section.5.12}%
+\contentsline {section}{\numberline {5.13}Файл logger.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{46}{section.5.13}%
+\contentsline {subsection}{\numberline {5.13.1}Подробное описание}{46}{subsection.5.13.1}%
+\contentsline {section}{\numberline {5.14}Файл logger.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{47}{section.5.14}%
+\contentsline {subsection}{\numberline {5.14.1}Подробное описание}{48}{subsection.5.14.1}%
+\contentsline {section}{\numberline {5.15}logger.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{48}{section.5.15}%
+\contentsline {section}{\numberline {5.16}Файл main.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{49}{section.5.16}%
+\contentsline {subsection}{\numberline {5.16.1}Подробное описание}{49}{subsection.5.16.1}%
+\contentsline {subsection}{\numberline {5.16.2}Функции}{50}{subsection.5.16.2}%
+\contentsline {subsubsection}{\numberline {5.16.2.1}main()}{50}{subsubsection.5.16.2.1}%
+\contentsline {section}{\numberline {5.17}Файл server.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{50}{section.5.17}%
+\contentsline {subsection}{\numberline {5.17.1}Подробное описание}{50}{subsection.5.17.1}%
+\contentsline {section}{\numberline {5.18}Файл server.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{51}{section.5.18}%
+\contentsline {subsection}{\numberline {5.18.1}Подробное описание}{51}{subsection.5.18.1}%
+\contentsline {section}{\numberline {5.19}server.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{52}{section.5.19}%
+\contentsline {section}{\numberline {5.20}Файл user\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}database.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{52}{section.5.20}%
+\contentsline {subsection}{\numberline {5.20.1}Подробное описание}{53}{subsection.5.20.1}%
+\contentsline {section}{\numberline {5.21}Файл user\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}database.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{54}{section.5.21}%
+\contentsline {subsection}{\numberline {5.21.1}Подробное описание}{55}{subsection.5.21.1}%
+\contentsline {section}{\numberline {5.22}user\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}database.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{55}{section.5.22}%
+\contentsline {section}{\numberline {5.23}Файл user\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}interface.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}cpp}{55}{section.5.23}%
+\contentsline {subsection}{\numberline {5.23.1}Подробное описание}{56}{subsection.5.23.1}%
+\contentsline {section}{\numberline {5.24}Файл user\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}interface.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{56}{section.5.24}%
+\contentsline {subsection}{\numberline {5.24.1}Подробное описание}{57}{subsection.5.24.1}%
+\contentsline {section}{\numberline {5.25}user\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}\_\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}interface.\discretionary {\mbox {\scriptsize $\hookleftarrow $}}{}{}h}{58}{section.5.25}%
+\contentsline {chapter}{{\cyrillictext \CYRP \cyrr \cyre \cyrd \cyrm \cyre \cyrt \cyrn \cyrery \cyrishrt \ \cyru \cyrk \cyra \cyrz \cyra \cyrt \cyre \cyrl \cyrsftsn }}{59}{section*.82}%

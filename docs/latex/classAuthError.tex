@@ -1,0 +1,76 @@
+\doxysection{Класс Auth\+Error}
+\hypertarget{classAuthError}{}\label{classAuthError}\index{AuthError@{AuthError}}
+
+
+Исключение аутентификации (ошибки проверки логина/пароля).  
+
+
+
+
+{\ttfamily \#include $<$errors.\+h$>$}
+
+
+
+Граф наследования\+:Auth\+Error\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classAuthError__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса Auth\+Error\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classAuthError__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAuthError_a7aec789af888dc779b7a3eb14dd07390}{Auth\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор исключения аутентификации. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Открытые члены унаследованные от \mbox{\hyperlink{classProgramError}{Program\+Error}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classProgramError_adb5d33c7a9de57599c230187cefab2b2}{Program\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор класса исключения. \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classProgramError_af358c6633bff8c7cb4c7cc2782873059}{what}} () const noexcept override
+\begin{DoxyCompactList}\small\item\em Возвращает текст сообщения об ошибке. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Дополнительные унаследованные члены}
+\doxysubsection*{Защищенные данные унаследованные от \mbox{\hyperlink{classProgramError}{Program\+Error}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classProgramError_ae7eb07dd3262d37dd656cd8f2701fe06}{message}}
+\begin{DoxyCompactList}\small\item\em Текст сообщения об ошибке \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Исключение аутентификации (ошибки проверки логина/пароля). 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classAuthError_a7aec789af888dc779b7a3eb14dd07390}\label{classAuthError_a7aec789af888dc779b7a3eb14dd07390} 
+\index{AuthError@{AuthError}!AuthError@{AuthError}}
+\index{AuthError@{AuthError}!AuthError@{AuthError}}
+\doxysubsubsection{\texorpdfstring{AuthError()}{AuthError()}}
+{\footnotesize\ttfamily Auth\+Error\+::\+Auth\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Конструктор исключения аутентификации. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em msg} & Описание ошибки. \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{errors_8h}{errors.\+h}}\item 
+\mbox{\hyperlink{errors_8cpp}{errors.\+cpp}}\end{DoxyCompactItemize}

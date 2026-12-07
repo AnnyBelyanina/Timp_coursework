@@ -1,0 +1,204 @@
+\begin{theindex}
+
+  \item {\texorpdfstring{$\sim$}{\string~}Communicator}
+    \subitem {Communicator}, \hyperpage{12}
+  \item {\texorpdfstring{$\sim$}{\string~}Logger}
+    \subitem {Logger}, \hyperpage{20}
+  \item {\texorpdfstring{$\sim$}{\string~}Server}
+    \subitem {Server}, \hyperpage{26}
+
+  \indexspace
+
+  \item {acceptClient}
+    \subitem {Server}, \hyperpage{26}
+  \item {auth}
+    \subitem {Server}, \hyperpage{27}
+  \item {authenticate}
+    \subitem {Authenticator}, \hyperpage{8}
+  \item {Authenticator}, \hyperpage{7}
+    \subitem {authenticate}, \hyperpage{8}
+    \subitem {Authenticator}, \hyperpage{8}
+    \subitem {calculateHash}, \hyperpage{9}
+    \subitem {db}, \hyperpage{9}
+  \item {authenticator.cpp}, \hyperpage{35}
+  \item {authenticator.h}, \hyperpage{36}
+  \item {AuthError}, \hyperpage{9}
+    \subitem {AuthError}, \hyperpage{11}
+
+  \indexspace
+
+  \item {calculateHash}
+    \subitem {Authenticator}, \hyperpage{9}
+  \item {calculateMean}
+    \subitem {DataProcessor}, \hyperpage{14}
+  \item {close}
+    \subitem {Communicator}, \hyperpage{12}
+  \item {Communicator}, \hyperpage{11}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Communicator}, 
+		\hyperpage{12}
+    \subitem {close}, \hyperpage{12}
+    \subitem {Communicator}, \hyperpage{12}
+    \subitem {connect}, \hyperpage{13}
+    \subitem {receive}, \hyperpage{13}
+    \subitem {send}, \hyperpage{13}
+    \subitem {socket}, \hyperpage{14}
+  \item {communicator.cpp}, \hyperpage{38}
+  \item {communicator.h}, \hyperpage{39}
+  \item {connect}
+    \subitem {Communicator}, \hyperpage{13}
+
+  \indexspace
+
+  \item {data\_processor.cpp}, \hyperpage{41}
+  \item {data\_processor.h}, \hyperpage{42}
+  \item {databaseFile}
+    \subitem {ServerParams}, \hyperpage{28}
+  \item {DataProcessor}, \hyperpage{14}
+    \subitem {calculateMean}, \hyperpage{14}
+  \item {db}
+    \subitem {Authenticator}, \hyperpage{9}
+    \subitem {Server}, \hyperpage{27}
+
+  \indexspace
+
+  \item {errors.cpp}, \hyperpage{43}
+  \item {errors.h}, \hyperpage{44}
+
+  \indexspace
+
+  \item {filename}
+    \subitem {Logger}, \hyperpage{21}
+    \subitem {UserDatabase}, \hyperpage{30}
+  \item {findUser}
+    \subitem {UserDatabase}, \hyperpage{30}
+
+  \indexspace
+
+  \item {getParams}
+    \subitem {UserInterface}, \hyperpage{32}
+
+  \indexspace
+
+  \item {InterfaceError}, \hyperpage{15}
+    \subitem {InterfaceError}, \hyperpage{16}
+  \item {IOError}, \hyperpage{17}
+    \subitem {IOError}, \hyperpage{18}
+
+  \indexspace
+
+  \item {load}
+    \subitem {UserDatabase}, \hyperpage{30}
+  \item {log}
+    \subitem {Server}, \hyperpage{27}
+  \item {logError}
+    \subitem {Logger}, \hyperpage{20}
+  \item {logFile}
+    \subitem {Logger}, \hyperpage{21}
+    \subitem {ServerParams}, \hyperpage{28}
+  \item {Logger}, \hyperpage{18}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Logger}, \hyperpage{20}
+    \subitem {filename}, \hyperpage{21}
+    \subitem {logError}, \hyperpage{20}
+    \subitem {logFile}, \hyperpage{21}
+    \subitem {Logger}, \hyperpage{19}
+    \subitem {logInfo}, \hyperpage{20}
+    \subitem {writeLog}, \hyperpage{20}
+  \item {logger.cpp}, \hyperpage{46}
+  \item {logger.h}, \hyperpage{47}
+  \item {logInfo}
+    \subitem {Logger}, \hyperpage{20}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{50}
+  \item {main.cpp}, \hyperpage{49}
+    \subitem {main}, \hyperpage{50}
+  \item {message}
+    \subitem {ProgramError}, \hyperpage{25}
+
+  \indexspace
+
+  \item {NetworkError}, \hyperpage{21}
+    \subitem {NetworkError}, \hyperpage{22}
+
+  \indexspace
+
+  \item {params}
+    \subitem {UserInterface}, \hyperpage{33}
+  \item {parseArgs}
+    \subitem {UserInterface}, \hyperpage{32}
+  \item {port}
+    \subitem {Server}, \hyperpage{27}
+    \subitem {ServerParams}, \hyperpage{29}
+  \item {processor}
+    \subitem {Server}, \hyperpage{27}
+  \item {ProgramError}, \hyperpage{23}
+    \subitem {message}, \hyperpage{25}
+    \subitem {ProgramError}, \hyperpage{24}
+    \subitem {what}, \hyperpage{24}
+
+  \indexspace
+
+  \item {receive}
+    \subitem {Communicator}, \hyperpage{13}
+
+  \indexspace
+
+  \item {send}
+    \subitem {Communicator}, \hyperpage{13}
+  \item {Server}, \hyperpage{25}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Server}, \hyperpage{26}
+    \subitem {acceptClient}, \hyperpage{26}
+    \subitem {auth}, \hyperpage{27}
+    \subitem {db}, \hyperpage{27}
+    \subitem {log}, \hyperpage{27}
+    \subitem {port}, \hyperpage{27}
+    \subitem {processor}, \hyperpage{27}
+    \subitem {Server}, \hyperpage{26}
+    \subitem {serverSocket}, \hyperpage{28}
+    \subitem {start}, \hyperpage{27}
+  \item {server.cpp}, \hyperpage{50}
+  \item {server.h}, \hyperpage{51}
+  \item {ServerParams}, \hyperpage{28}
+    \subitem {databaseFile}, \hyperpage{28}
+    \subitem {logFile}, \hyperpage{28}
+    \subitem {port}, \hyperpage{29}
+  \item {serverSocket}
+    \subitem {Server}, \hyperpage{28}
+  \item {showHelp}
+    \subitem {UserInterface}, \hyperpage{33}
+  \item {socket}
+    \subitem {Communicator}, \hyperpage{14}
+  \item {start}
+    \subitem {Server}, \hyperpage{27}
+
+  \indexspace
+
+  \item {user\_database.cpp}, \hyperpage{52}
+  \item {user\_database.h}, \hyperpage{54}
+  \item {user\_interface.cpp}, \hyperpage{55}
+  \item {user\_interface.h}, \hyperpage{56}
+  \item {UserDatabase}, \hyperpage{29}
+    \subitem {filename}, \hyperpage{30}
+    \subitem {findUser}, \hyperpage{30}
+    \subitem {load}, \hyperpage{30}
+    \subitem {UserDatabase}, \hyperpage{29}
+    \subitem {users}, \hyperpage{31}
+  \item {UserInterface}, \hyperpage{31}
+    \subitem {getParams}, \hyperpage{32}
+    \subitem {params}, \hyperpage{33}
+    \subitem {parseArgs}, \hyperpage{32}
+    \subitem {showHelp}, \hyperpage{33}
+    \subitem {UserInterface}, \hyperpage{32}
+  \item {users}
+    \subitem {UserDatabase}, \hyperpage{31}
+
+  \indexspace
+
+  \item {what}
+    \subitem {ProgramError}, \hyperpage{24}
+  \item {writeLog}
+    \subitem {Logger}, \hyperpage{20}
+
+\end{theindex}

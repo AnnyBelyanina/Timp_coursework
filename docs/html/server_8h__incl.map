@@ -1,0 +1,32 @@
+<map id="server.h" name="server.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="402,5,477,31"/>
+<area shape="rect" id="Node000002" href="$user__interface_8h.html" title="Заголовочный файл модуля пользовательского интерфейса" alt="" coords="121,152,248,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="402,21,358,24,307,33,256,51,233,64,212,81,202,93,195,108,188,139,183,138,190,106,198,90,208,77,230,59,254,46,306,27,358,18,402,16"/>
+<area shape="rect" id="Node000004" href="$logger_8h.html" title="Заголовочный файл модуля ведения журнала работы" alt="" coords="23,79,98,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="403,29,112,83,111,78,402,24"/>
+<area shape="rect" id="Node000006" href="$user__database_8h.html" title="Заголовочный файл модуля пользовательского интерфейса" alt="" coords="553,152,683,177"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="478,21,583,41,633,56,652,66,664,77,670,94,667,112,644,144,640,141,662,110,665,95,660,80,649,70,631,61,582,46,477,26"/>
+<area shape="rect" id="Node000008" href="$authenticator_8h.html" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="530,79,650,104"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="465,28,554,70,552,75,462,33"/>
+<area shape="rect" id="Node000009" href="$data__processor_8h.html" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="373,79,505,104"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="442,31,442,65,437,65,437,31"/>
+<area shape="rect" id="Node000011" href="$communicator_8h.html" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="223,79,349,104"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="416,33,325,75,322,70,414,28"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="725,79,802,104"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="478,25,712,76,711,81,477,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="257,225,315,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="203,175,260,215,257,219,200,180"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="47,106,31,121,16,139,8,159,9,167,13,176,28,187,51,198,112,214,182,225,243,231,243,236,181,230,111,219,49,203,25,192,9,179,4,169,3,158,11,137,27,117,44,102"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="24,152,97,177"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="63,104,63,138,58,138,58,104"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="565,180,329,230,328,225,564,175"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="593,225,643,251"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="621,178,621,212,615,212,615,178"/>
+<area shape="poly" id="edge10_Node000008_Node000003" title=" " alt="" coords="581,106,544,142,491,180,450,199,407,213,330,232,328,227,405,208,448,194,489,175,541,138,578,102"/>
+<area shape="poly" id="edge11_Node000008_Node000006" title=" " alt="" coords="597,103,611,138,606,140,592,105"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="415,152,477,177"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="443,104,446,138,441,139,438,105"/>
+<area shape="poly" id="edge15_Node000011_Node000003" title=" " alt="" coords="289,104,289,212,283,212,283,104"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="323,152,390,177"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="300,102,338,140,334,144,296,106"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="communicator.h" name="communicator.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="80,5,207,31"/>
+<area shape="rect" id="Node000002" href="$communicator_8cpp.html" title="Реализация модуля сетевого взаимодействия" alt="" coords="5,79,148,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,43,89,80,86,77,121,39"/>
+<area shape="rect" id="Node000003" href="$server_8h.html" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="173,79,247,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,39,201,77,197,80,162,43"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Точка входа в программу vcalc_server." alt="" coords="113,152,195,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="194,117,165,154,161,150,190,113"/>
+<area shape="rect" id="Node000005" href="$server_8cpp.html" title="Реализация главного модуля сервера" alt="" coords="220,152,309,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="229,113,258,150,254,154,225,117"/>
+</map>

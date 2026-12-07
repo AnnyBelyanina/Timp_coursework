@@ -1,0 +1,33 @@
+\doxysection{server.\+h}
+\hypertarget{server_8h_source}{}\label{server_8h_source}\mbox{\hyperlink{server_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{user__interface_8h}{user\_interface.h}}"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{logger_8h}{logger.h}}"{}}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{user__database_8h}{user\_database.h}}"{}}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{authenticator_8h}{authenticator.h}}"{}}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{data__processor_8h}{data\_processor.h}}"{}}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{communicator_8h}{communicator.h}}"{}}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classServer}{Server}}\ \{}
+\DoxyCodeLine{00024\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classServer_a926c9dae229a62b6d33fdbb41dca6d82}{port}};\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classServer_a0e1f90d176dd31898b84088e6f4c1d87}{serverSocket}};\ \ \ }
+\DoxyCodeLine{00027\ \ \ \ \ std::unique\_ptr<Logger>\ \mbox{\hyperlink{classServer_a4e856fb70269f4ca7b179b3a95b88c15}{log}};\ }
+\DoxyCodeLine{00028\ \ \ \ \ std::unique\_ptr<UserDatabase>\ \mbox{\hyperlink{classServer_af1d4382b3592848e059ab8c74db7e7d4}{db}};\ }
+\DoxyCodeLine{00029\ \ \ \ \ std::unique\_ptr<Authenticator>\ \mbox{\hyperlink{classServer_abcdbd62dbe35c0eee342590179a834c1}{auth}};\ }
+\DoxyCodeLine{00030\ \ \ \ \ std::unique\_ptr<DataProcessor>\ \mbox{\hyperlink{classServer_ab64286adf2c925cc15d1648b946365eb}{processor}};\ }
+\DoxyCodeLine{00031\ \ \ \ \ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classServer_a26c39a526718763d7daa45e973a18bc3}{acceptClient}}(\textcolor{keywordtype}{int}\ clientSocket);}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classServer}{Server}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{structServerParams}{ServerParams}}\&\ params);}
+\DoxyCodeLine{00048\ \ \ \ \ }
+\DoxyCodeLine{00053\ \ \ \ \ \mbox{\hyperlink{classServer_a4b3aa2579cb1c8cd1d069582c14d0fa6}{\string~Server}}();}
+\DoxyCodeLine{00054\ \ \ \ \ }
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classServer_a7eac07d2582fa01c2671362efa955b31}{start}}();}
+\DoxyCodeLine{00061\ \};}
+
+\end{DoxyCode}

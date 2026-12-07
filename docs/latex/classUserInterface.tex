@@ -1,0 +1,124 @@
+\doxysection{Класс User\+Interface}
+\hypertarget{classUserInterface}{}\label{classUserInterface}\index{UserInterface@{UserInterface}}
+
+
+Класс пользовательского интерфейса.  
+
+
+
+
+{\ttfamily \#include $<$user\+\_\+interface.\+h$>$}
+
+
+
+Граф связей класса User\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=164pt]{classUserInterface__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUserInterface_ae6fb70370701b3bd6120e923df9705b0}{User\+Interface}} ()
+\item 
+bool \mbox{\hyperlink{classUserInterface_a1cbb284183114f443bb220e4ac570fba}{parse\+Args}} (int argc, char \texorpdfstring{$\ast$}{*}argv\mbox{[}$\,$\mbox{]})
+\begin{DoxyCompactList}\small\item\em Разбор параметров командной строки. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUserInterface_abef6a90950370a17298ac8aba348c865}{show\+Help}} ()
+\begin{DoxyCompactList}\small\item\em Вывод справки по использованию программы. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structServerParams}{Server\+Params}} \mbox{\hyperlink{classUserInterface_afe31c9a4bf05528483fb19fa4915b672}{get\+Params}} () const
+\begin{DoxyCompactList}\small\item\em Получение текущих параметров программы. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structServerParams}{Server\+Params}} \mbox{\hyperlink{classUserInterface_afc9085888429b39cded1887e8766ecfc}{params}}
+\begin{DoxyCompactList}\small\item\em Текущие параметры программы \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс пользовательского интерфейса. 
+
+Разбор параметров командной строки с помощью boost\+::program\+\_\+options. \begin{DoxyWarning}{Предупреждения}
+Требует установки библиотеки boost. 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classUserInterface_ae6fb70370701b3bd6120e923df9705b0}\label{classUserInterface_ae6fb70370701b3bd6120e923df9705b0} 
+\index{UserInterface@{UserInterface}!UserInterface@{UserInterface}}
+\index{UserInterface@{UserInterface}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{UserInterface()}{UserInterface()}}
+{\footnotesize\ttfamily User\+Interface\+::\+User\+Interface (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Методы}
+\Hypertarget{classUserInterface_afe31c9a4bf05528483fb19fa4915b672}\label{classUserInterface_afe31c9a4bf05528483fb19fa4915b672} 
+\index{UserInterface@{UserInterface}!getParams@{getParams}}
+\index{getParams@{getParams}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{getParams()}{getParams()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structServerParams}{Server\+Params}} User\+Interface\+::get\+Params (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получение текущих параметров программы. 
+
+\begin{DoxyReturn}{Возвращает}
+Структура \doxylink{structServerParams}{Server\+Params} с текущими настройками. 
+\end{DoxyReturn}
+\Hypertarget{classUserInterface_a1cbb284183114f443bb220e4ac570fba}\label{classUserInterface_a1cbb284183114f443bb220e4ac570fba} 
+\index{UserInterface@{UserInterface}!parseArgs@{parseArgs}}
+\index{parseArgs@{parseArgs}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{parseArgs()}{parseArgs()}}
+{\footnotesize\ttfamily bool User\+Interface\+::parse\+Args (\begin{DoxyParamCaption}\item[{int}]{argc,  }\item[{char \texorpdfstring{$\ast$}{*}}]{argv\mbox{[}$\,$\mbox{]} }\end{DoxyParamCaption})}
+
+
+
+Разбор параметров командной строки. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em argc} & Количество аргументов. \\
+\hline
+\mbox{\texttt{ in}}  & {\em argv} & Массив аргументов. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если разбор успешен; false, если выведена справка. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classInterfaceError}{Interface\+Error},при} & неизвестном параметре или отсутствии значения. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classUserInterface_abef6a90950370a17298ac8aba348c865}\label{classUserInterface_abef6a90950370a17298ac8aba348c865} 
+\index{UserInterface@{UserInterface}!showHelp@{showHelp}}
+\index{showHelp@{showHelp}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{showHelp()}{showHelp()}}
+{\footnotesize\ttfamily void User\+Interface\+::show\+Help (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Вывод справки по использованию программы. 
+
+Отображает информацию о доступных параметрах командной строки и их значениях по умолчанию. 
+
+\doxysubsection{Данные класса}
+\Hypertarget{classUserInterface_afc9085888429b39cded1887e8766ecfc}\label{classUserInterface_afc9085888429b39cded1887e8766ecfc} 
+\index{UserInterface@{UserInterface}!params@{params}}
+\index{params@{params}!UserInterface@{UserInterface}}
+\doxysubsubsection{\texorpdfstring{params}{params}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structServerParams}{Server\+Params}} User\+Interface\+::params\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Текущие параметры программы 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{user__interface_8h}{user\+\_\+interface.\+h}}\item 
+\mbox{\hyperlink{user__interface_8cpp}{user\+\_\+interface.\+cpp}}\end{DoxyCompactItemize}

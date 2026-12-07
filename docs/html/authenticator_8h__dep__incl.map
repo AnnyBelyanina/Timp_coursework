@@ -1,0 +1,11 @@
+<map id="authenticator.h" name="authenticator.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="77,5,197,31"/>
+<area shape="rect" id="Node000002" href="$authenticator_8cpp.html" title="Реализация модуля аутентификации клиентов" alt="" coords="5,79,140,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="119,43,85,80,81,77,115,39"/>
+<area shape="rect" id="Node000003" href="$server_8h.html" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="165,79,239,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,39,193,77,189,80,155,43"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Точка входа в программу vcalc_server." alt="" coords="105,152,187,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="186,117,157,154,153,150,182,113"/>
+<area shape="rect" id="Node000005" href="$server_8cpp.html" title="Реализация главного модуля сервера" alt="" coords="212,152,301,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="221,113,250,150,246,154,217,117"/>
+</map>

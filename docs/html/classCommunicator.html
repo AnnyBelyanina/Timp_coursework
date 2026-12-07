@@ -1,0 +1,344 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vcalc_server: Класс Communicator</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vcalc_server<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Серверная программа для клиент-серверной системы обработки данных</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classCommunicator-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс Communicator</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс сетевого взаимодействия.  
+ <a href="classCommunicator.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="communicator_8h_source.html">communicator.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a0a7739a0e7a54f2c716b657278c7108d" id="r_a0a7739a0e7a54f2c716b657278c7108d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a0a7739a0e7a54f2c716b657278c7108d">Communicator</a> (int fd)</td></tr>
+<tr class="memdesc:a0a7739a0e7a54f2c716b657278c7108d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор класса.  <br /></td></tr>
+<tr class="separator:a0a7739a0e7a54f2c716b657278c7108d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ced5362bf7438924f8d7f1b0c5ec391" id="r_a4ced5362bf7438924f8d7f1b0c5ec391"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a4ced5362bf7438924f8d7f1b0c5ec391">~Communicator</a> ()</td></tr>
+<tr class="memdesc:a4ced5362bf7438924f8d7f1b0c5ec391"><td class="mdescLeft">&#160;</td><td class="mdescRight">Деструктор класса.  <br /></td></tr>
+<tr class="separator:a4ced5362bf7438924f8d7f1b0c5ec391"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af53fba3dcaf365059e8a14d651162d7f" id="r_af53fba3dcaf365059e8a14d651162d7f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#af53fba3dcaf365059e8a14d651162d7f">connect</a> ()</td></tr>
+<tr class="memdesc:af53fba3dcaf365059e8a14d651162d7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Установка TCP-соединения с сервером.  <br /></td></tr>
+<tr class="separator:af53fba3dcaf365059e8a14d651162d7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74001095ba17c054c37ac9ec28cb25a3" id="r_a74001095ba17c054c37ac9ec28cb25a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a74001095ba17c054c37ac9ec28cb25a3">receive</a> (void *buffer, size_t size)</td></tr>
+<tr class="memdesc:a74001095ba17c054c37ac9ec28cb25a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Приём данных из сетевого соединения.  <br /></td></tr>
+<tr class="separator:a74001095ba17c054c37ac9ec28cb25a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa75fa1f2ba8be6db588920a2c5a5eea6" id="r_aa75fa1f2ba8be6db588920a2c5a5eea6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#aa75fa1f2ba8be6db588920a2c5a5eea6">send</a> (const void *buffer, size_t size)</td></tr>
+<tr class="memdesc:aa75fa1f2ba8be6db588920a2c5a5eea6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отправка данных в сетевое соединение.  <br /></td></tr>
+<tr class="separator:aa75fa1f2ba8be6db588920a2c5a5eea6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e202fdfbc9ad191260b4da285d2f071" id="r_a0e202fdfbc9ad191260b4da285d2f071"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a0e202fdfbc9ad191260b4da285d2f071">close</a> ()</td></tr>
+<tr class="memdesc:a0e202fdfbc9ad191260b4da285d2f071"><td class="mdescLeft">&#160;</td><td class="mdescRight">Завершение сетевого соединения.  <br /></td></tr>
+<tr class="separator:a0e202fdfbc9ad191260b4da285d2f071"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ab02219bda4e189c43c2b48cb9bba347e" id="r_ab02219bda4e189c43c2b48cb9bba347e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#ab02219bda4e189c43c2b48cb9bba347e">socket</a></td></tr>
+<tr class="memdesc:ab02219bda4e189c43c2b48cb9bba347e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Дескриптор сокета для сетевого взаимодействия  <br /></td></tr>
+<tr class="separator:ab02219bda4e189c43c2b48cb9bba347e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс сетевого взаимодействия. </p>
+<p>Реализует клиентское TCP-соединение с сервером. </p><dl class="section warning"><dt>Предупреждения</dt><dd>Все методы сетевых операций могут возбуждать исключения при ошибках связи. </dd></dl>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a0a7739a0e7a54f2c716b657278c7108d" name="a0a7739a0e7a54f2c716b657278c7108d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a7739a0e7a54f2c716b657278c7108d">&#9670;&#160;</a></span>Communicator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Communicator::Communicator </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>fd</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конструктор класса. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">fd</td><td>Дескриптор файла (номер порта или существующий сокет). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4ced5362bf7438924f8d7f1b0c5ec391" name="a4ced5362bf7438924f8d7f1b0c5ec391"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ced5362bf7438924f8d7f1b0c5ec391">&#9670;&#160;</a></span>~Communicator()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Communicator::~Communicator </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Деструктор класса. </p>
+<p>Автоматически закрывает сокет при уничтожении объекта, если он не был закрыт явно методом <a class="el" href="classCommunicator.html#a0e202fdfbc9ad191260b4da285d2f071" title="Завершение сетевого соединения.">close()</a>. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a0e202fdfbc9ad191260b4da285d2f071" name="a0e202fdfbc9ad191260b4da285d2f071"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e202fdfbc9ad191260b4da285d2f071">&#9670;&#160;</a></span>close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Communicator::close </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Завершение сетевого соединения. </p>
+<p>Закрывает сокет и освобождает связанные ресурсы. </p><dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a>,если</td><td>произошла ошибка при закрытии сокета. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af53fba3dcaf365059e8a14d651162d7f" name="af53fba3dcaf365059e8a14d651162d7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af53fba3dcaf365059e8a14d651162d7f">&#9670;&#160;</a></span>connect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Communicator::connect </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Установка TCP-соединения с сервером. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>true при успешном установлении соединения. </dd></dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a>,если</td><td>не удалось создать сокет или установить соединение. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a74001095ba17c054c37ac9ec28cb25a3" name="a74001095ba17c054c37ac9ec28cb25a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74001095ba17c054c37ac9ec28cb25a3">&#9670;&#160;</a></span>receive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Communicator::receive </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>buffer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Приём данных из сетевого соединения. </p>
+<p>Блокирующая операция чтения указанного количества байт из сокета. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">buffer</td><td>Буфер для записи принятых данных. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Размер буфера в байтах. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a>,если</td><td>произошла ошибка приёма данных. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa75fa1f2ba8be6db588920a2c5a5eea6" name="aa75fa1f2ba8be6db588920a2c5a5eea6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa75fa1f2ba8be6db588920a2c5a5eea6">&#9670;&#160;</a></span>send()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Communicator::send </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>buffer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Отправка данных в сетевое соединение. </p>
+<p>Блокирующая операция записи указанного количества байт в сокет. </p><dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">buffer</td><td>Буфер с отправляемыми данными. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">size</td><td>Размер данных в байтах. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a>,если</td><td>произошла ошибка отправки данных. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="ab02219bda4e189c43c2b48cb9bba347e" name="ab02219bda4e189c43c2b48cb9bba347e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab02219bda4e189c43c2b48cb9bba347e">&#9670;&#160;</a></span>socket</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Communicator::socket</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Дескриптор сокета для сетевого взаимодействия </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="communicator_8h_source.html">communicator.h</a></li>
+<li><a class="el" href="communicator_8cpp.html">communicator.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<map id="user_database.h" name="user_database.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля пользовательского интерфейса" alt="" coords="137,5,267,31"/>
+<area shape="rect" id="Node000002" href="$authenticator_8h.html" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="45,79,165,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="177,41,122,81,119,76,174,37"/>
+<area shape="rect" id="Node000004" href="$server_8h.html" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="165,152,239,177"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="205,45,205,152,199,152,199,45"/>
+<area shape="rect" id="Node000007" href="$user__database_8cpp.html" title="Реализация модуля работы с базой пользователей" alt="" coords="239,79,383,104"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="232,36,295,76,292,81,230,40"/>
+<area shape="rect" id="Node000003" href="$authenticator_8cpp.html" title="Реализация модуля аутентификации клиентов" alt="" coords="5,152,140,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,118,80,153,75,151,91,116"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="133,110,188,150,185,154,130,114"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html" title="Точка входа в программу vcalc_server." alt="" coords="106,225,189,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="187,190,158,227,154,224,183,187"/>
+<area shape="rect" id="Node000006" href="$server_8cpp.html" title="Реализация главного модуля сервера" alt="" coords="213,225,303,251"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="222,187,251,224,247,227,218,190"/>
+</map>

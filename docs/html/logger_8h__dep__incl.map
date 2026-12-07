@@ -1,0 +1,11 @@
+<map id="logger.h" name="logger.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля ведения журнала работы" alt="" coords="66,5,141,31"/>
+<area shape="rect" id="Node000002" href="$logger_8cpp.html" title="Реализация модуля ведения журнала работы" alt="" coords="5,79,95,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,43,61,80,57,77,84,40"/>
+<area shape="rect" id="Node000003" href="$server_8h.html" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="119,79,194,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="122,40,150,77,146,80,118,43"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Точка входа в программу vcalc_server." alt="" coords="59,152,142,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="141,117,112,154,108,150,137,113"/>
+<area shape="rect" id="Node000005" href="$server_8cpp.html" title="Реализация главного модуля сервера" alt="" coords="167,152,256,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="176,113,205,150,200,154,172,117"/>
+</map>

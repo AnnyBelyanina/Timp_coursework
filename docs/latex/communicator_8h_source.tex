@@ -1,0 +1,26 @@
+\doxysection{communicator.\+h}
+\hypertarget{communicator_8h_source}{}\label{communicator_8h_source}\mbox{\hyperlink{communicator_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <cstdint>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCommunicator}{Communicator}}\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classCommunicator_ab02219bda4e189c43c2b48cb9bba347e}{socket}};\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classCommunicator}{Communicator}}(\textcolor{keywordtype}{int}\ fd);}
+\DoxyCodeLine{00033\ \ \ \ \ \mbox{\hyperlink{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391}{\string~Communicator}}();}
+\DoxyCodeLine{00034\ \ \ \ \ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classCommunicator_af53fba3dcaf365059e8a14d651162d7f}{connect}}();}
+\DoxyCodeLine{00041\ \ \ \ \ }
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCommunicator_a74001095ba17c054c37ac9ec28cb25a3}{receive}}(\textcolor{keywordtype}{void}*\ buffer,\ \textcolor{keywordtype}{size\_t}\ size);}
+\DoxyCodeLine{00050\ \ \ \ \ }
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCommunicator_aa75fa1f2ba8be6db588920a2c5a5eea6}{send}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{void}*\ buffer,\ \textcolor{keywordtype}{size\_t}\ size);}
+\DoxyCodeLine{00059\ \ \ \ \ }
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classCommunicator_a0e202fdfbc9ad191260b4da285d2f071}{close}}();}
+\DoxyCodeLine{00066\ \ \ \ \ }
+\DoxyCodeLine{00067\ \};}
+
+\end{DoxyCode}

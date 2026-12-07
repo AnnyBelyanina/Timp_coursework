@@ -1,0 +1,166 @@
+\doxysection{Класс Communicator}
+\hypertarget{classCommunicator}{}\label{classCommunicator}\index{Communicator@{Communicator}}
+
+
+Класс сетевого взаимодействия.  
+
+
+
+
+{\ttfamily \#include $<$communicator.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCommunicator_a0a7739a0e7a54f2c716b657278c7108d}{Communicator}} (int fd)
+\begin{DoxyCompactList}\small\item\em Конструктор класса. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391}{\texorpdfstring{$\sim$}{\string~}\+Communicator}} ()
+\begin{DoxyCompactList}\small\item\em Деструктор класса. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classCommunicator_af53fba3dcaf365059e8a14d651162d7f}{connect}} ()
+\begin{DoxyCompactList}\small\item\em Установка TCP-\/соединения с сервером. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_a74001095ba17c054c37ac9ec28cb25a3}{receive}} (void \texorpdfstring{$\ast$}{*}buffer, size\+\_\+t size)
+\begin{DoxyCompactList}\small\item\em Приём данных из сетевого соединения. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_aa75fa1f2ba8be6db588920a2c5a5eea6}{send}} (const void \texorpdfstring{$\ast$}{*}buffer, size\+\_\+t size)
+\begin{DoxyCompactList}\small\item\em Отправка данных в сетевое соединение. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_a0e202fdfbc9ad191260b4da285d2f071}{close}} ()
+\begin{DoxyCompactList}\small\item\em Завершение сетевого соединения. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classCommunicator_ab02219bda4e189c43c2b48cb9bba347e}{socket}}
+\begin{DoxyCompactList}\small\item\em Дескриптор сокета для сетевого взаимодействия \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс сетевого взаимодействия. 
+
+Реализует клиентское TCP-\/соединение с сервером. \begin{DoxyWarning}{Предупреждения}
+Все методы сетевых операций могут возбуждать исключения при ошибках связи. 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classCommunicator_a0a7739a0e7a54f2c716b657278c7108d}\label{classCommunicator_a0a7739a0e7a54f2c716b657278c7108d} 
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\index{Communicator@{Communicator}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{Communicator()}{Communicator()}}
+{\footnotesize\ttfamily Communicator\+::\+Communicator (\begin{DoxyParamCaption}\item[{int}]{fd }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em fd} & Дескриптор файла (номер порта или существующий сокет). \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391}\label{classCommunicator_a4ced5362bf7438924f8d7f1b0c5ec391} 
+\index{Communicator@{Communicator}!````~Communicator@{\texorpdfstring{$\sim$}{\string~}Communicator}}
+\index{````~Communicator@{\texorpdfstring{$\sim$}{\string~}Communicator}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Communicator()}{\string~Communicator()}}
+{\footnotesize\ttfamily Communicator\+::\texorpdfstring{$\sim$}{\string~}\+Communicator (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Деструктор класса. 
+
+Автоматически закрывает сокет при уничтожении объекта, если он не был закрыт явно методом \doxylink{classCommunicator_a0e202fdfbc9ad191260b4da285d2f071}{close()}. 
+
+\doxysubsection{Методы}
+\Hypertarget{classCommunicator_a0e202fdfbc9ad191260b4da285d2f071}\label{classCommunicator_a0e202fdfbc9ad191260b4da285d2f071} 
+\index{Communicator@{Communicator}!close@{close}}
+\index{close@{close}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily void Communicator\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Завершение сетевого соединения. 
+
+Закрывает сокет и освобождает связанные ресурсы. 
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error},если} & произошла ошибка при закрытии сокета. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classCommunicator_af53fba3dcaf365059e8a14d651162d7f}\label{classCommunicator_af53fba3dcaf365059e8a14d651162d7f} 
+\index{Communicator@{Communicator}!connect@{connect}}
+\index{connect@{connect}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily bool Communicator\+::connect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Установка TCP-\/соединения с сервером. 
+
+\begin{DoxyReturn}{Возвращает}
+true при успешном установлении соединения. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error},если} & не удалось создать сокет или установить соединение. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classCommunicator_a74001095ba17c054c37ac9ec28cb25a3}\label{classCommunicator_a74001095ba17c054c37ac9ec28cb25a3} 
+\index{Communicator@{Communicator}!receive@{receive}}
+\index{receive@{receive}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{receive()}{receive()}}
+{\footnotesize\ttfamily void Communicator\+::receive (\begin{DoxyParamCaption}\item[{void \texorpdfstring{$\ast$}{*}}]{buffer,  }\item[{size\+\_\+t}]{size }\end{DoxyParamCaption})}
+
+
+
+Приём данных из сетевого соединения. 
+
+Блокирующая операция чтения указанного количества байт из сокета. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ out}}  & {\em buffer} & Буфер для записи принятых данных. \\
+\hline
+\mbox{\texttt{ in}}  & {\em size} & Размер буфера в байтах. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error},если} & произошла ошибка приёма данных. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classCommunicator_aa75fa1f2ba8be6db588920a2c5a5eea6}\label{classCommunicator_aa75fa1f2ba8be6db588920a2c5a5eea6} 
+\index{Communicator@{Communicator}!send@{send}}
+\index{send@{send}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{send()}{send()}}
+{\footnotesize\ttfamily void Communicator\+::send (\begin{DoxyParamCaption}\item[{const void \texorpdfstring{$\ast$}{*}}]{buffer,  }\item[{size\+\_\+t}]{size }\end{DoxyParamCaption})}
+
+
+
+Отправка данных в сетевое соединение. 
+
+Блокирующая операция записи указанного количества байт в сокет. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em buffer} & Буфер с отправляемыми данными. \\
+\hline
+\mbox{\texttt{ in}}  & {\em size} & Размер данных в байтах. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error},если} & произошла ошибка отправки данных. \\
+\hline
+\end{DoxyExceptions}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classCommunicator_ab02219bda4e189c43c2b48cb9bba347e}\label{classCommunicator_ab02219bda4e189c43c2b48cb9bba347e} 
+\index{Communicator@{Communicator}!socket@{socket}}
+\index{socket@{socket}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{socket}{socket}}
+{\footnotesize\ttfamily int Communicator\+::socket\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Дескриптор сокета для сетевого взаимодействия 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{communicator_8h}{communicator.\+h}}\item 
+\mbox{\hyperlink{communicator_8cpp}{communicator.\+cpp}}\end{DoxyCompactItemize}

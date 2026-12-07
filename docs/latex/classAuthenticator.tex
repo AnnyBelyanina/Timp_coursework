@@ -1,0 +1,129 @@
+\doxysection{Класс Authenticator}
+\hypertarget{classAuthenticator}{}\label{classAuthenticator}\index{Authenticator@{Authenticator}}
+
+
+Класс аутентификации клиентов.  
+
+
+
+
+{\ttfamily \#include $<$authenticator.\+h$>$}
+
+
+
+Граф связей класса Authenticator\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classAuthenticator__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAuthenticator_a02a849d3629672521f9ed50ae5537fa6}{Authenticator}} (const \mbox{\hyperlink{classUserDatabase}{User\+Database}} \&database)
+\begin{DoxyCompactList}\small\item\em Конструктор класса. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classAuthenticator_a03875c1345b78bddeb78915889894e69}{authenticate}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Аутентификация клиента. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classAuthenticator_ad1d7f85d1f56a578ba60cfc346519dcc}{calculate\+Hash}} (const std\+::string \&salt, const std\+::string \&password) const
+\begin{DoxyCompactList}\small\item\em Вычисление хеша SHA-\/256 от соли и пароля. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+const \mbox{\hyperlink{classUserDatabase}{User\+Database}} \& \mbox{\hyperlink{classAuthenticator_a308630317f0b9632c6d6bb179d29870f}{db}}
+\begin{DoxyCompactList}\small\item\em Ссылка на объект базы данных пользователей \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс аутентификации клиентов. 
+
+Использует хеш-\/функцию SHA-\/256 и "{}соль"{} SALT16 для безопасной проверки подлинности пользователя по открытому каналу связи. \begin{DoxyWarning}{Предупреждения}
+Требует подключения сторонней криптографической библиотеки Crypto++. 
+\end{DoxyWarning}
+
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classAuthenticator_a02a849d3629672521f9ed50ae5537fa6}\label{classAuthenticator_a02a849d3629672521f9ed50ae5537fa6} 
+\index{Authenticator@{Authenticator}!Authenticator@{Authenticator}}
+\index{Authenticator@{Authenticator}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{Authenticator()}{Authenticator()}}
+{\footnotesize\ttfamily Authenticator\+::\+Authenticator (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classUserDatabase}{User\+Database}} \&}]{database }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em database} & Ссылка на объект базы данных пользователей. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classAuthenticator_a03875c1345b78bddeb78915889894e69}\label{classAuthenticator_a03875c1345b78bddeb78915889894e69} 
+\index{Authenticator@{Authenticator}!authenticate@{authenticate}}
+\index{authenticate@{authenticate}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{authenticate()}{authenticate()}}
+{\footnotesize\ttfamily bool Authenticator\+::authenticate (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Аутентификация клиента. 
+
+Извлекает логин, соль и хеш из сообщения, находит пользователя в базе, вычисляет эталонный хеш и сравнивает его с полученным от клиента. 
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em msg} & Сообщение аутентификации вида LOGIN\texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|}\+SALT16\texorpdfstring{$\vert$}{|}\texorpdfstring{$\vert$}{|}\+HASH64. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true при успешной аутентификации. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classAuthError}{Auth\+Error},если} & сообщение слишком короткое или пользователь не найден в базе. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classAuthenticator_ad1d7f85d1f56a578ba60cfc346519dcc}\label{classAuthenticator_ad1d7f85d1f56a578ba60cfc346519dcc} 
+\index{Authenticator@{Authenticator}!calculateHash@{calculateHash}}
+\index{calculateHash@{calculateHash}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{calculateHash()}{calculateHash()}}
+{\footnotesize\ttfamily std\+::string Authenticator\+::calculate\+Hash (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{salt,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Вычисление хеша SHA-\/256 от соли и пароля. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em salt} & Соль (строка из 16 шестнадцатеричных цифр). \\
+\hline
+\mbox{\texttt{ in}}  & {\em password} & Пароль пользователя. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Хеш в виде строки шестнадцатеричных цифр (64 символа). 
+\end{DoxyReturn}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classAuthenticator_a308630317f0b9632c6d6bb179d29870f}\label{classAuthenticator_a308630317f0b9632c6d6bb179d29870f} 
+\index{Authenticator@{Authenticator}!db@{db}}
+\index{db@{db}!Authenticator@{Authenticator}}
+\doxysubsubsection{\texorpdfstring{db}{db}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{classUserDatabase}{User\+Database}}\& Authenticator\+::db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Ссылка на объект базы данных пользователей 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{authenticator_8h}{authenticator.\+h}}\item 
+\mbox{\hyperlink{authenticator_8cpp}{authenticator.\+cpp}}\end{DoxyCompactItemize}

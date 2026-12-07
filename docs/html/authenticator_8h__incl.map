@@ -1,0 +1,10 @@
+<map id="authenticator.h" name="authenticator.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="13,5,133,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,152,64,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="70,32,52,79,40,138,35,137,47,78,65,30"/>
+<area shape="rect" id="Node000003" href="$user__database_8h.html" title="Заголовочный файл модуля пользовательского интерфейса" alt="" coords="61,79,190,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="84,29,111,66,107,69,80,33"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="112,106,62,145,59,141,109,102"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="100,152,151,177"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="128,104,128,138,123,138,123,104"/>
+</map>

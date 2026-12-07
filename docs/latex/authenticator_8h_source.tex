@@ -1,0 +1,21 @@
+\doxysection{authenticator.\+h}
+\hypertarget{authenticator_8h_source}{}\label{authenticator_8h_source}\mbox{\hyperlink{authenticator_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{user__database_8h}{user\_database.h}}"{}}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAuthenticator}{Authenticator}}\{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classUserDatabase}{UserDatabase}}\&\ \mbox{\hyperlink{classAuthenticator_a308630317f0b9632c6d6bb179d29870f}{db}};\ }
+\DoxyCodeLine{00022\ \ \ \ \ }
+\DoxyCodeLine{00029\ \ \ \ \ std::string\ \mbox{\hyperlink{classAuthenticator_ad1d7f85d1f56a578ba60cfc346519dcc}{calculateHash}}(\textcolor{keyword}{const}\ std::string\&\ salt,\ \textcolor{keyword}{const}\ std::string\&\ password)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00030\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classAuthenticator}{Authenticator}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classUserDatabase}{UserDatabase}}\&\ database);}
+\DoxyCodeLine{00036\ \ \ \ \ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classAuthenticator_a03875c1345b78bddeb78915889894e69}{authenticate}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00046\ \};}
+\DoxyCodeLine{00047\ }
+
+\end{DoxyCode}

@@ -1,0 +1,11 @@
+<map id="data_processor.h" name="data_processor.h">
+<area shape="rect" id="Node000001" title="Заголовочный файл модуля аутентификации клиентов" alt="" coords="79,5,211,31"/>
+<area shape="rect" id="Node000002" href="$data__processor_8cpp.html" title="Реализация модуля обработки данных" alt="" coords="5,79,152,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,43,91,80,88,77,123,39"/>
+<area shape="rect" id="Node000003" href="$server_8h.html" title="Заголовочный файл модуля сетевого взаимодействия" alt="" coords="176,79,251,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,39,204,77,200,80,164,42"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Точка входа в программу vcalc_server." alt="" coords="116,152,199,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="198,117,168,154,164,150,193,113"/>
+<area shape="rect" id="Node000005" href="$server_8cpp.html" title="Реализация главного модуля сервера" alt="" coords="223,152,313,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="233,113,261,150,257,154,229,117"/>
+</map>

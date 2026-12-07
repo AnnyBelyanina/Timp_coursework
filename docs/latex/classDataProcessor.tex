@@ -1,0 +1,48 @@
+\doxysection{Класс Data\+Processor}
+\hypertarget{classDataProcessor}{}\label{classDataProcessor}\index{DataProcessor@{DataProcessor}}
+
+
+Класс обработки данных.  
+
+
+
+
+{\ttfamily \#include $<$data\+\_\+processor.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+double \mbox{\hyperlink{classDataProcessor_a573ccb130a3c5279d18276c3a8d2055f}{calculate\+Mean}} (const std\+::vector$<$ double $>$ \&vec) const
+\begin{DoxyCompactList}\small\item\em Вычисление среднего арифметического значения вектора. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс обработки данных. 
+
+Вычисление среднего арифметического значения вектора вещественных чисел. Метод calculate\+Mean — осуществляет вычисление среднего арифметического. 
+
+\doxysubsection{Методы}
+\Hypertarget{classDataProcessor_a573ccb130a3c5279d18276c3a8d2055f}\label{classDataProcessor_a573ccb130a3c5279d18276c3a8d2055f} 
+\index{DataProcessor@{DataProcessor}!calculateMean@{calculateMean}}
+\index{calculateMean@{calculateMean}!DataProcessor@{DataProcessor}}
+\doxysubsubsection{\texorpdfstring{calculateMean()}{calculateMean()}}
+{\footnotesize\ttfamily double Data\+Processor\+::calculate\+Mean (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ double $>$ \&}]{vec }\end{DoxyParamCaption}) const}
+
+
+
+Вычисление среднего арифметического значения вектора. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em vec} & Вектор значений типа double. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Среднее арифметическое значение элементов вектора. Для пустого вектора возвращается 0.\+0. При переполнении вверх возвращается +inf, при переполнении вниз возвращается -\/inf. 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{data__processor_8h}{data\+\_\+processor.\+h}}\item 
+\mbox{\hyperlink{data__processor_8cpp}{data\+\_\+processor.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,76 @@
+\doxysection{Класс Interface\+Error}
+\hypertarget{classInterfaceError}{}\label{classInterfaceError}\index{InterfaceError@{InterfaceError}}
+
+
+Исключение пользовательского интерфейса (ошибки параметров командной строки).  
+
+
+
+
+{\ttfamily \#include $<$errors.\+h$>$}
+
+
+
+Граф наследования\+:Interface\+Error\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classInterfaceError__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса Interface\+Error\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=166pt]{classInterfaceError__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classInterfaceError_a959a51d4ab424d64379cd36fe2482111}{Interface\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор исключения интерфейса. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Открытые члены унаследованные от \mbox{\hyperlink{classProgramError}{Program\+Error}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classProgramError_adb5d33c7a9de57599c230187cefab2b2}{Program\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор класса исключения. \end{DoxyCompactList}\item 
+const char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classProgramError_af358c6633bff8c7cb4c7cc2782873059}{what}} () const noexcept override
+\begin{DoxyCompactList}\small\item\em Возвращает текст сообщения об ошибке. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Дополнительные унаследованные члены}
+\doxysubsection*{Защищенные данные унаследованные от \mbox{\hyperlink{classProgramError}{Program\+Error}}}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classProgramError_ae7eb07dd3262d37dd656cd8f2701fe06}{message}}
+\begin{DoxyCompactList}\small\item\em Текст сообщения об ошибке \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Исключение пользовательского интерфейса (ошибки параметров командной строки). 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classInterfaceError_a959a51d4ab424d64379cd36fe2482111}\label{classInterfaceError_a959a51d4ab424d64379cd36fe2482111} 
+\index{InterfaceError@{InterfaceError}!InterfaceError@{InterfaceError}}
+\index{InterfaceError@{InterfaceError}!InterfaceError@{InterfaceError}}
+\doxysubsubsection{\texorpdfstring{InterfaceError()}{InterfaceError()}}
+{\footnotesize\ttfamily Interface\+Error\+::\+Interface\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Конструктор исключения интерфейса. 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em msg} & Описание ошибки. \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{errors_8h}{errors.\+h}}\item 
+\mbox{\hyperlink{errors_8cpp}{errors.\+cpp}}\end{DoxyCompactItemize}
