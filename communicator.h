@@ -1,7 +1,7 @@
 /** @file
  * @author Белянина А.А.
  * @version 1.0
- * @date 22.11.2026
+ * @date 18.12.2026
  * @copyright ИБСТ ПГУ
  * @warning Это учебный пример
  * @brief Заголовочный файл модуля сетевого взаимодействия
@@ -57,6 +57,7 @@ public:
      */
     void send(const void* buffer, size_t size);
     
+    void setTimeout(int seconds);
     /**
      * @brief Завершение сетевого соединения.
      * @details Закрывает сокет и освобождает связанные ресурсы.

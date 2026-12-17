@@ -1,7 +1,7 @@
 /** @file
  * @author Белянина А.А.
  * @version 1.0
- * @date 22.11.2026
+ * @date 18.12.2026
  * @copyright ИБСТ ПГУ
  * @warning Это учебный пример
  * @brief Реализация главного модуля сервера
@@ -54,6 +54,13 @@ void Server::start() {
     address.sin_addr.s_addr = INADDR_ANY;
     address.sin_port = htons(port);
 
+    /**
+    * @brief Обработка ошибки привязки сокета
+    * 
+    * При невозможности занять порт (например, порт < 1024 без прав 
+    * суперпользователя или порт уже занят) ошибка записывается 
+    * в журнал работы программы перед выбросом исключения.
+    */
     if (bind(serverSocket, (struct sockaddr *)&address, sizeof(address)) < 0) {
         std::string errMsg = "Не удалось привязать сокет к порту " + std::to_string(port);
         log->logError(errMsg);
@@ -90,30 +97,41 @@ void Server::start() {
     }
 }
 
+std::string Server::readAuthMessage(int clientSocket) {
+    int buflen = 256;
+    std::unique_ptr<char[]> buf(new char[buflen]);
+    int actualSize = 0;  // реальное количество байт
+    
+    while (true) {
+        int rc = recv(clientSocket, buf.get(), buflen, MSG_PEEK);
+        if (rc == -1) {
+            throw NetworkError("Ошибка чтения аутентификационного сообщения");
+        }
+        if (rc < buflen) {
+            actualSize = rc;  // запоминаем реальную длину
+            break;
+        }
+        buflen *= 2;
+        buf = std::unique_ptr<char[]>(new char[buflen]);
+    }
+    
+    // Используем actualSize
+    std::string authMsg(buf.get(), actualSize);
+    int rc2 = recv(clientSocket, nullptr, actualSize, MSG_TRUNC);
+    if (rc2 == -1) {
+        throw NetworkError("Ошибка очистки буфера сокета");
+    }
+    
+    return authMsg;
+}
 void Server::acceptClient(int clientSocket) {
     Communicator comm(clientSocket);
 
-    // Аутентификация
-    // Читаем первые 4 байта
-    uint32_t firstBytes = 0;
-    comm.receive(&firstBytes, sizeof(firstBytes));
-    
-    std::string authMsg;
-    
-    // Если это разумная длина (< 1000), читаем столько байт
-    if (firstBytes < 1000 && firstBytes > 0) {
-        authMsg.resize(firstBytes);
-        comm.receive(&authMsg[0], firstBytes);
-    } else {
-        // Иначе это часть данных, читаем ещё 80 байт (итого 84 байта: LOGIN + SALT16 + HASH64)
-        authMsg.resize(4);
-        memcpy(&authMsg[0], &firstBytes, 4);
-        
-        std::string remaining(80, '\0');
-        comm.receive(&remaining[0], 80);
-        authMsg += remaining;
-    }
-    
+    // Аутентификация (чтение всего сообщения целиком)
+    std::string authMsg = readAuthMessage(clientSocket);
+
+    log->logInfo("Получено аутентификационное сообщение длиной: " + std::to_string(authMsg.length()));
+
     bool isAuth = auth->authenticate(authMsg);
 
     if (isAuth) {
