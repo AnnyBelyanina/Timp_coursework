@@ -55,7 +55,9 @@ void Server::start() {
     address.sin_port = htons(port);
 
     if (bind(serverSocket, (struct sockaddr *)&address, sizeof(address)) < 0) {
-        throw IOError("Не удалось привязать сокет к порту " + std::to_string(port));
+        std::string errMsg = "Не удалось привязать сокет к порту " + std::to_string(port);
+        log->logError(errMsg);
+        throw IOError(errMsg);
     }
 
     // 3. Начинаем слушать
