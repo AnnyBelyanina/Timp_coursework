@@ -22,6 +22,8 @@ void \mbox{\hyperlink{classCommunicator_a74001095ba17c054c37ac9ec28cb25a3}{recei
 \begin{DoxyCompactList}\small\item\em Приём данных из сетевого соединения. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classCommunicator_aa75fa1f2ba8be6db588920a2c5a5eea6}{send}} (const void \texorpdfstring{$\ast$}{*}buffer, size\+\_\+t size)
 \begin{DoxyCompactList}\small\item\em Отправка данных в сетевое соединение. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCommunicator_a9bf585b250946647e61c26dbd3f47a43}{set\+Timeout}} (int seconds)
+\item 
 void \mbox{\hyperlink{classCommunicator_a0e202fdfbc9ad191260b4da285d2f071}{close}} ()
 \begin{DoxyCompactList}\small\item\em Завершение сетевого соединения. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
@@ -111,6 +113,8 @@ true при успешном установлении соединения.
 
 Приём данных из сетевого соединения. 
 
+Принимает данные из сокета с таймаутом
+
 Блокирующая операция чтения указанного количества байт из сокета. 
 \begin{DoxyParams}[1]{Аргументы}
 \mbox{\texttt{ out}}  & {\em buffer} & Буфер для записи принятых данных. \\
@@ -120,7 +124,23 @@ true при успешном установлении соединения.
 \end{DoxyParams}
 
 \begin{DoxyExceptions}{Исключения}
-{\em \doxylink{classNetworkError}{Network\+Error},если} & произошла ошибка приёма данных. \\
+{\em \doxylink{classNetworkError}{Network\+Error},если} & произошла ошибка приёма данных.\\
+\hline
+\end{DoxyExceptions}
+Метод читает ровно size байт в буфер buffer. Устанавливает таймаут приёма 5 секунды через setsockopt() с опцией SO\+\_\+\+RCVTIMEO для предотвращения бесконечного блокирования при получении некорректных данных от клиента.
+
+Если клиент отправляет меньше данных, чем ожидается (например, неверный тип данных), метод выбрасывает \doxylink{classNetworkError}{Network\+Error} после истечения таймаута.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em buffer} & Указатель на буфер для приёма данных \\
+\hline
+{\em size} & Количество байт для приёма \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error}} & При таймауте, ошибке сокета или отключении клиента \\
 \hline
 \end{DoxyExceptions}
 \Hypertarget{classCommunicator_aa75fa1f2ba8be6db588920a2c5a5eea6}\label{classCommunicator_aa75fa1f2ba8be6db588920a2c5a5eea6} 
@@ -145,6 +165,12 @@ true при успешном установлении соединения.
 {\em \doxylink{classNetworkError}{Network\+Error},если} & произошла ошибка отправки данных. \\
 \hline
 \end{DoxyExceptions}
+\Hypertarget{classCommunicator_a9bf585b250946647e61c26dbd3f47a43}\label{classCommunicator_a9bf585b250946647e61c26dbd3f47a43} 
+\index{Communicator@{Communicator}!setTimeout@{setTimeout}}
+\index{setTimeout@{setTimeout}!Communicator@{Communicator}}
+\doxysubsubsection{\texorpdfstring{setTimeout()}{setTimeout()}}
+{\footnotesize\ttfamily void Communicator\+::set\+Timeout (\begin{DoxyParamCaption}\item[{int}]{seconds }\end{DoxyParamCaption})}
+
 
 
 \doxysubsection{Данные класса}

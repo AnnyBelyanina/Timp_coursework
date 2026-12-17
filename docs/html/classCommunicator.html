@@ -100,6 +100,8 @@ $(function() {
 <tr class="memitem:aa75fa1f2ba8be6db588920a2c5a5eea6" id="r_aa75fa1f2ba8be6db588920a2c5a5eea6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#aa75fa1f2ba8be6db588920a2c5a5eea6">send</a> (const void *buffer, size_t size)</td></tr>
 <tr class="memdesc:aa75fa1f2ba8be6db588920a2c5a5eea6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Отправка данных в сетевое соединение.  <br /></td></tr>
 <tr class="separator:aa75fa1f2ba8be6db588920a2c5a5eea6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9bf585b250946647e61c26dbd3f47a43" id="r_a9bf585b250946647e61c26dbd3f47a43"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a9bf585b250946647e61c26dbd3f47a43">setTimeout</a> (int seconds)</td></tr>
+<tr class="separator:a9bf585b250946647e61c26dbd3f47a43"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0e202fdfbc9ad191260b4da285d2f071" id="r_a0e202fdfbc9ad191260b4da285d2f071"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCommunicator.html#a0e202fdfbc9ad191260b4da285d2f071">close</a> ()</td></tr>
 <tr class="memdesc:a0e202fdfbc9ad191260b4da285d2f071"><td class="mdescLeft">&#160;</td><td class="mdescRight">Завершение сетевого соединения.  <br /></td></tr>
 <tr class="separator:a0e202fdfbc9ad191260b4da285d2f071"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -247,6 +249,7 @@ $(function() {
 </div><div class="memdoc">
 
 <p>Приём данных из сетевого соединения. </p>
+<p>Принимает данные из сокета с таймаутом</p>
 <p>Блокирующая операция чтения указанного количества байт из сокета. </p><dl class="params"><dt>Аргументы</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[out]</td><td class="paramname">buffer</td><td>Буфер для записи принятых данных. </td></tr>
@@ -256,7 +259,22 @@ $(function() {
 </dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a>,если</td><td>произошла ошибка приёма данных. </td></tr>
+    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a>,если</td><td>произошла ошибка приёма данных.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Метод читает ровно size байт в буфер buffer. Устанавливает таймаут приёма 5 секунды через setsockopt() с опцией SO_RCVTIMEO для предотвращения бесконечного блокирования при получении некорректных данных от клиента.</p>
+<p>Если клиент отправляет меньше данных, чем ожидается (например, неверный тип данных), метод выбрасывает <a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a> после истечения таймаута.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">buffer</td><td>Указатель на буфер для приёма данных </td></tr>
+    <tr><td class="paramname">size</td><td>Количество байт для приёма </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="exception"><dt>Исключения</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classNetworkError.html" title="Сетевое исключение (ошибки сокетов и соединения).">NetworkError</a></td><td>При таймауте, ошибке сокета или отключении клиента </td></tr>
   </table>
   </dd>
 </dl>
@@ -303,6 +321,24 @@ $(function() {
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a9bf585b250946647e61c26dbd3f47a43" name="a9bf585b250946647e61c26dbd3f47a43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bf585b250946647e61c26dbd3f47a43">&#9670;&#160;</a></span>setTimeout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Communicator::setTimeout </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>seconds</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

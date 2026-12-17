@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.11.22)  7 DEC 2026 22:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.11.22)  17 DEC 2026 22:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1160,67 +1160,67 @@ LaTeX Font Warning: Font shape `T2A/pcr/m/n' undefined
 (Font)              using `T2A/cmr/m/n' instead on input line 10.
 
  <./classAuthenticator__coll__graph.pdf>
-<classAuthenticator__coll__graph.pdf, id=939, 166.6225pt x 165.61874pt>
+<classAuthenticator__coll__graph.pdf, id=949, 166.6225pt x 165.61874pt>
 File: classAuthenticator__coll__graph.pdf Graphic file (type pdf)
 <use classAuthenticator__coll__graph.pdf>
 Package pdftex.def Info: classAuthenticator__coll__graph.pdf  used on input lin
-e 19.
+e 18.
 (pdftex.def)             Requested size: 166.0pt x 165.01181pt.
 LaTeX Font Info:    Trying to load font information for TS1+phv on input line 2
-5.
+4.
 
 (/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1phv.fd
 File: ts1phv.fd 2020/03/25 scalable font definitions for TS1/phv.
 )
 LaTeX Font Info:    Font shape `TS1/phv/m/n' will be
-(Font)              scaled to size 8.99994pt on input line 25.
+(Font)              scaled to size 8.99994pt on input line 24.
 
 
 LaTeX Font Warning: Font shape `T2A/phv/m/it' undefined
-(Font)              using `T2A/phv/m/n' instead on input line 26.
+(Font)              using `T2A/phv/m/n' instead on input line 25.
 
 
 
 [7{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}]
 
 LaTeX Font Warning: Font shape `T2A/phv/bc/n' undefined
-(Font)              using `T2A/phv/m/n' instead on input line 44.
+(Font)              using `T2A/phv/m/n' instead on input line 43.
 
 
-Underfull \hbox (badness 10000) detected at line 44
+Underfull \hbox (badness 10000) detected at line 43
 [][][]
  []
 
 
 LaTeX Font Warning: Font shape `T2A/pcr/m/it' undefined
-(Font)              using `T2A/pcr/m/n' instead on input line 54.
+(Font)              using `T2A/pcr/m/n' instead on input line 53.
 
 
 
 [8]
-Underfull \hbox (badness 10000) detected at line 83
+Underfull \hbox (badness 10000) detected at line 82
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 108
+Underfull \hbox (badness 10000) detected at line 107
 [][][]
  []
 
 ) (./classAuthError.tex <./classAuthError__inherit__graph.pdf>
-<classAuthError__inherit__graph.pdf, id=985, 166.6225pt x 209.78375pt>
+<classAuthError__inherit__graph.pdf, id=995, 166.6225pt x 209.78375pt>
 File: classAuthError__inherit__graph.pdf Graphic file (type pdf)
 <use classAuthError__inherit__graph.pdf>
 Package pdftex.def Info: classAuthError__inherit__graph.pdf  used on input line
- 19.
+ 18.
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
 
 
 [9] <./classAuthError__coll__graph.pdf>
-<classAuthError__coll__graph.pdf, id=999, 166.6225pt x 209.78375pt>
+<classAuthError__coll__graph.pdf, id=1009, 166.6225pt x 209.78375pt>
 File: classAuthError__coll__graph.pdf Graphic file (type pdf)
 <use classAuthError__coll__graph.pdf>
-Package pdftex.def Info: classAuthError__coll__graph.pdf  used on input line 29
+Package pdftex.def Info: classAuthError__coll__graph.pdf  used on input line 27
 .
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
 
@@ -1228,14 +1228,14 @@ Package pdftex.def Info: classAuthError__coll__graph.pdf  used on input line 29
 [10]) (./classCommunicator.tex
 
 [11]
-Underfull \hbox (badness 10000) detected at line 37
+Underfull \hbox (badness 10000) detected at line 39
 [][][]
  []
 
 
 
 [12]
-Underfull \hbox (badness 10000) detected at line 96
+Underfull \hbox (badness 10000) detected at line 98
 [][][]
  []
 
@@ -1249,247 +1249,252 @@ Underfull \hbox (badness 10000) detected at line 40
  []
 
 ) (./classInterfaceError.tex <./classInterfaceError__inherit__graph.pdf>
-<classInterfaceError__inherit__graph.pdf, id=1095, 166.6225pt x 209.78375pt>
+<classInterfaceError__inherit__graph.pdf, id=1109, 166.6225pt x 209.78375pt>
 File: classInterfaceError__inherit__graph.pdf Graphic file (type pdf)
 <use classInterfaceError__inherit__graph.pdf>
 Package pdftex.def Info: classInterfaceError__inherit__graph.pdf  used on input
- line 19.
+ line 18.
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
- <./classInterfaceError__coll__graph.pdf>
-<classInterfaceError__coll__graph.pdf, id=1103, 166.6225pt x 209.78375pt>
+
+
+[15] <./classInterfaceError__coll__graph.pdf>
+<classInterfaceError__coll__graph.pdf, id=1125, 166.6225pt x 209.78375pt>
 File: classInterfaceError__coll__graph.pdf Graphic file (type pdf)
 <use classInterfaceError__coll__graph.pdf>
 Package pdftex.def Info: classInterfaceError__coll__graph.pdf  used on input li
-ne 29.
+ne 27.
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
 
 
-[15]
-
 [16]) (./classIOError.tex <./classIOError__inherit__graph.pdf>
-<classIOError__inherit__graph.pdf, id=1137, 166.6225pt x 209.78375pt>
+<classIOError__inherit__graph.pdf, id=1151, 166.6225pt x 209.78375pt>
 File: classIOError__inherit__graph.pdf Graphic file (type pdf)
 <use classIOError__inherit__graph.pdf>
 Package pdftex.def Info: classIOError__inherit__graph.pdf  used on input line 1
-9.
+8.
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
- <./classIOError__coll__graph.pdf>
-<classIOError__coll__graph.pdf, id=1145, 166.6225pt x 209.78375pt>
+
+
+[17] <./classIOError__coll__graph.pdf>
+<classIOError__coll__graph.pdf, id=1166, 166.6225pt x 209.78375pt>
 File: classIOError__coll__graph.pdf Graphic file (type pdf)
 <use classIOError__coll__graph.pdf>
-Package pdftex.def Info: classIOError__coll__graph.pdf  used on input line 29.
+Package pdftex.def Info: classIOError__coll__graph.pdf  used on input line 27.
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
 
 
-[17]) (./classLogger.tex
+[18]) (./classLogger.tex
 
-[18]
+[19]
 Underfull \hbox (badness 10000) detected at line 40
 [][][]
  []
 
 
 
-[19]
+[20]
 
-[20]) (./classNetworkError.tex <./classNetworkError__inherit__graph.pdf>
-<classNetworkError__inherit__graph.pdf, id=1212, 166.6225pt x 209.78375pt>
+[21]) (./classNetworkError.tex <./classNetworkError__inherit__graph.pdf>
+<classNetworkError__inherit__graph.pdf, id=1233, 166.6225pt x 209.78375pt>
 File: classNetworkError__inherit__graph.pdf Graphic file (type pdf)
 <use classNetworkError__inherit__graph.pdf>
 Package pdftex.def Info: classNetworkError__inherit__graph.pdf  used on input l
-ine 19.
+ine 18.
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
  <./classNetworkError__coll__graph.pdf>
-<classNetworkError__coll__graph.pdf, id=1220, 166.6225pt x 209.78375pt>
+<classNetworkError__coll__graph.pdf, id=1241, 166.6225pt x 209.78375pt>
 File: classNetworkError__coll__graph.pdf Graphic file (type pdf)
 <use classNetworkError__coll__graph.pdf>
 Package pdftex.def Info: classNetworkError__coll__graph.pdf  used on input line
- 29.
+ 27.
 (pdftex.def)             Requested size: 166.0pt x 209.01497pt.
 
 
-[21]
-
 [22]) (./classProgramError.tex <./classProgramError__inherit__graph.pdf>
-<classProgramError__inherit__graph.pdf, id=1254, 412.54124pt x 209.78375pt>
+<classProgramError__inherit__graph.pdf, id=1264, 412.54124pt x 209.78375pt>
 File: classProgramError__inherit__graph.pdf Graphic file (type pdf)
 <use classProgramError__inherit__graph.pdf>
 Package pdftex.def Info: classProgramError__inherit__graph.pdf  used on input l
-ine 19.
+ine 18.
 (pdftex.def)             Requested size: 350.0pt x 177.9841pt.
- <./classProgramError__coll__graph.pdf>
-<classProgramError__coll__graph.pdf, id=1262, 166.6225pt x 154.5775pt>
+
+
+[23] <./classProgramError__coll__graph.pdf>
+<classProgramError__coll__graph.pdf, id=1283, 166.6225pt x 154.5775pt>
 File: classProgramError__coll__graph.pdf Graphic file (type pdf)
 <use classProgramError__coll__graph.pdf>
 Package pdftex.def Info: classProgramError__coll__graph.pdf  used on input line
- 29.
+ 27.
 (pdftex.def)             Requested size: 166.0pt x 154.01102pt.
 
 
-[23]
-Underfull \hbox (badness 10000) detected at line 80
+[24]
+Underfull \hbox (badness 10000) detected at line 78
 [][][]
  []
 
-
-
-[24]) (./classServer.tex
-Underfull \hbox (badness 10000) in paragraph at lines 30--31
-
- []
-
-
-Underfull \hbox (badness 10000) detected at line 47
-[][][]
- []
-
-
+) (./classServer.tex
 
 [25]
+Underfull \hbox (badness 10000) in paragraph at lines 32--33
+
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 49
+[][][]
+ []
+
+
 
 [26]
-Underfull \hbox (badness 10000) in paragraph at lines 159--160
+
+[27]
+Underfull \hbox (badness 10000) detected at line 122
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 188--189
 
  []
 
 
 
-[27]) (./structServerParams.tex) (./classUserDatabase.tex
+[28]) (./structServerParams.tex
 
-[28]
+[29]) (./classUserDatabase.tex
 Underfull \hbox (badness 10000) detected at line 33
 [][][]
  []
 
 
 
-[29]
+[30]
 Underfull \hbox (badness 10000) detected at line 74
 [][][]
  []
 
 
+
+[31]
 Underfull \hbox (badness 10000) detected at line 87
 [][][]
  []
 
-
-
-[30]) (./classUserInterface.tex <./classUserInterface__coll__graph.pdf>
-<classUserInterface__coll__graph.pdf, id=1392, 164.615pt x 165.61874pt>
+) (./classUserInterface.tex <./classUserInterface__coll__graph.pdf>
+<classUserInterface__coll__graph.pdf, id=1419, 164.615pt x 165.61874pt>
 File: classUserInterface__coll__graph.pdf Graphic file (type pdf)
 <use classUserInterface__coll__graph.pdf>
 Package pdftex.def Info: classUserInterface__coll__graph.pdf  used on input lin
-e 19.
+e 18.
 (pdftex.def)             Requested size: 164.0pt x 165.00423pt.
 
 
-[31]
-Underfull \hbox (badness 10000) detected at line 43
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 68
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 88
-[][][]
- []
-
-
-
-[32])
-
-[33]
-
-[34
-
-]
-{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 5.
-(./authenticator_8cpp.tex <./authenticator_8cpp__incl.pdf>
-<authenticator_8cpp__incl.pdf, id=1443, 580.1675pt x 264.99pt>
-File: authenticator_8cpp__incl.pdf Graphic file (type pdf)
-<use authenticator_8cpp__incl.pdf>
-Package pdftex.def Info: authenticator_8cpp__incl.pdf  used on input line 18.
-(pdftex.def)             Requested size: 350.0pt x 159.8605pt.
-
-Underfull \hbox (badness 10000) detected at line 26
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 29
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 32
-[][][]
- []
-
-
-
-[35]
-Underfull \hbox (badness 10000) detected at line 35
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 38
-[][][]
- []
-
-) (./authenticator_8h.tex <./authenticator_8h__incl.pdf>
-<authenticator_8h__incl.pdf, id=1465, 219.82124pt x 209.78375pt>
-File: authenticator_8h__incl.pdf Graphic file (type pdf)
-<use authenticator_8h__incl.pdf>
-Package pdftex.def Info: authenticator_8h__incl.pdf  used on input line 15.
-(pdftex.def)             Requested size: 219.0pt x 209.00536pt.
- <./authenticator_8h__dep__incl.pdf>
-<authenticator_8h__dep__incl.pdf, id=1473, 303.1325pt x 209.78375pt>
-File: authenticator_8h__dep__incl.pdf Graphic file (type pdf)
-<use authenticator_8h__dep__incl.pdf>
-Package pdftex.def Info: authenticator_8h__dep__incl.pdf  used on input line 23
-.
-(pdftex.def)             Requested size: 302.0pt x 209.00215pt.
-
-
-[36]
-Underfull \hbox (badness 10000) detected at line 36
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 39
-[][][]
- []
-
-
+[32]
 Underfull \hbox (badness 10000) detected at line 42
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 45
+Underfull \hbox (badness 10000) detected at line 67
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 48
+
+[33]
+Underfull \hbox (badness 10000) detected at line 87
+[][][]
+ []
+
+)
+
+[34]
+{\cyrillictext \CYRG \cyrl \cyra \cyrv \cyra } 5.
+(./authenticator_8cpp.tex <./authenticator_8cpp__incl.pdf>
+<authenticator_8cpp__incl.pdf, id=1467, 580.1675pt x 264.99pt>
+File: authenticator_8cpp__incl.pdf Graphic file (type pdf)
+<use authenticator_8cpp__incl.pdf>
+Package pdftex.def Info: authenticator_8cpp__incl.pdf  used on input line 17.
+(pdftex.def)             Requested size: 350.0pt x 159.8605pt.
+
+Underfull \hbox (badness 10000) detected at line 25
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 28
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 31
+[][][]
+ []
+
+
+
+[35
+
+]
+Underfull \hbox (badness 10000) detected at line 34
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 37
+[][][]
+ []
+
+) (./authenticator_8h.tex <./authenticator_8h__incl.pdf>
+<authenticator_8h__incl.pdf, id=1488, 219.82124pt x 209.78375pt>
+File: authenticator_8h__incl.pdf Graphic file (type pdf)
+<use authenticator_8h__incl.pdf>
+Package pdftex.def Info: authenticator_8h__incl.pdf  used on input line 14.
+(pdftex.def)             Requested size: 219.0pt x 209.00536pt.
+ <./authenticator_8h__dep__incl.pdf>
+<authenticator_8h__dep__incl.pdf, id=1496, 303.1325pt x 209.78375pt>
+File: authenticator_8h__dep__incl.pdf Graphic file (type pdf)
+<use authenticator_8h__dep__incl.pdf>
+Package pdftex.def Info: authenticator_8h__dep__incl.pdf  used on input line 21
+.
+(pdftex.def)             Requested size: 302.0pt x 209.00215pt.
+
+
+[36]
+Underfull \hbox (badness 10000) detected at line 34
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 37
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 40
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 43
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 46
 [][][]
  []
 
 ) (./authenticator_8h_source.tex
 
 [37]) (./communicator_8cpp.tex <./communicator_8cpp__incl.pdf>
-<communicator_8cpp__incl.pdf, id=1505, 418.56375pt x 209.78375pt>
+<communicator_8cpp__incl.pdf, id=1528, 483.8075pt x 209.78375pt>
 File: communicator_8cpp__incl.pdf Graphic file (type pdf)
 <use communicator_8cpp__incl.pdf>
 Package pdftex.def Info: communicator_8cpp__incl.pdf  used on input line 17.
-(pdftex.def)             Requested size: 350.0pt x 175.41687pt.
+(pdftex.def)             Requested size: 350.0pt x 151.7708pt.
 
 Underfull \hbox (badness 10000) detected at line 25
 [][][]
@@ -1518,21 +1523,103 @@ Underfull \hbox (badness 10000) detected at line 37
  []
 
 ) (./communicator_8h.tex <./communicator_8h__incl.pdf>
-<communicator_8h__incl.pdf, id=1520, 192.72pt x 154.5775pt>
+<communicator_8h__incl.pdf, id=1543, 192.72pt x 154.5775pt>
 File: communicator_8h__incl.pdf Graphic file (type pdf)
 <use communicator_8h__incl.pdf>
-Package pdftex.def Info: communicator_8h__incl.pdf  used on input line 15.
+Package pdftex.def Info: communicator_8h__incl.pdf  used on input line 14.
 (pdftex.def)             Requested size: 192.0pt x 153.99922pt.
  <./communicator_8h__dep__incl.pdf>
-<communicator_8h__dep__incl.pdf, id=1528, 309.155pt x 209.78375pt>
+<communicator_8h__dep__incl.pdf, id=1551, 309.155pt x 209.78375pt>
 File: communicator_8h__dep__incl.pdf Graphic file (type pdf)
 <use communicator_8h__dep__incl.pdf>
-Package pdftex.def Info: communicator_8h__dep__incl.pdf  used on input line 23.
+Package pdftex.def Info: communicator_8h__dep__incl.pdf  used on input line 21.
 
 (pdftex.def)             Requested size: 308.0pt x 209.01816pt.
 
 
 [39]
+Underfull \hbox (badness 10000) detected at line 34
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 37
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 40
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 43
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 46
+[][][]
+ []
+
+) (./communicator_8h_source.tex) (./data__processor_8cpp.tex <./data__processor
+_8cpp__incl.pdf>
+<data__processor_8cpp__incl.pdf, id=1577, 190.7125pt x 209.78375pt>
+File: data__processor_8cpp__incl.pdf Graphic file (type pdf)
+<use data__processor_8cpp__incl.pdf>
+Package pdftex.def Info: data__processor_8cpp__incl.pdf  used on input line 13.
+
+(pdftex.def)             Requested size: 190.0pt x 209.00856pt.
+
+
+[40]
+Underfull \hbox (badness 10000) detected at line 21
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 24
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 27
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 30
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 33
+[][][]
+ []
+
+) (./data__processor_8h.tex <./data__processor_8h__incl.pdf>
+<data__processor_8h__incl.pdf, id=1592, 179.67125pt x 154.5775pt>
+File: data__processor_8h__incl.pdf Graphic file (type pdf)
+<use data__processor_8h__incl.pdf>
+Package pdftex.def Info: data__processor_8h__incl.pdf  used on input line 13.
+(pdftex.def)             Requested size: 179.0pt x 154.01102pt.
+
+
+[41] <./data__processor_8h__dep__incl.pdf>
+<data__processor_8h__dep__incl.pdf, id=1606, 312.16624pt x 209.78375pt>
+File: data__processor_8h__dep__incl.pdf Graphic file (type pdf)
+<use data__processor_8h__dep__incl.pdf>
+Package pdftex.def Info: data__processor_8h__dep__incl.pdf  used on input line 
+20.
+(pdftex.def)             Requested size: 311.0pt x 209.00536pt.
+
+Underfull \hbox (badness 10000) detected at line 33
+[][][]
+ []
+
+
+
+[42]
 Underfull \hbox (badness 10000) detected at line 36
 [][][]
  []
@@ -1552,61 +1639,102 @@ Underfull \hbox (badness 10000) detected at line 45
 [][][]
  []
 
+) (./data__processor_8h_source.tex) (./errors_8cpp.tex <./errors_8cpp__incl.pdf
+>
+<errors_8cpp__incl.pdf, id=1626, 208.78pt x 209.78375pt>
+File: errors_8cpp__incl.pdf Graphic file (type pdf)
+<use errors_8cpp__incl.pdf>
+Package pdftex.def Info: errors_8cpp__incl.pdf  used on input line 13.
+(pdftex.def)             Requested size: 208.0pt x 209.01176pt.
+
+
+[43]
+Underfull \hbox (badness 10000) detected at line 21
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 24
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 27
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 30
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 33
+[][][]
+ []
+
+) (./errors_8h.tex <./errors_8h__incl.pdf>
+<errors_8h__incl.pdf, id=1642, 208.78pt x 154.5775pt>
+File: errors_8h__incl.pdf Graphic file (type pdf)
+<use errors_8h__incl.pdf>
+Package pdftex.def Info: errors_8h__incl.pdf  used on input line 14.
+(pdftex.def)             Requested size: 208.0pt x 154.00865pt.
+ <./errors_8h__dep__incl.pdf>
+<errors_8h__dep__incl.pdf, id=1650, 895.345pt x 154.5775pt>
+File: errors_8h__dep__incl.pdf Graphic file (type pdf)
+<use errors_8h__dep__incl.pdf>
+Package pdftex.def Info: errors_8h__dep__incl.pdf  used on input line 21.
+(pdftex.def)             Requested size: 350.0pt x 60.42648pt.
+
+
+[44]
+Underfull \hbox (badness 10000) detected at line 42
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 45
+[][][]
+ []
+
 
 Underfull \hbox (badness 10000) detected at line 48
 [][][]
  []
 
-) (./communicator_8h_source.tex) (./data__processor_8cpp.tex <./data__processor
-_8cpp__incl.pdf>
-<data__processor_8cpp__incl.pdf, id=1553, 190.7125pt x 209.78375pt>
-File: data__processor_8cpp__incl.pdf Graphic file (type pdf)
-<use data__processor_8cpp__incl.pdf>
-Package pdftex.def Info: data__processor_8cpp__incl.pdf  used on input line 14.
 
-(pdftex.def)             Requested size: 190.0pt x 209.00856pt.
-
-
-[40]
-Underfull \hbox (badness 10000) detected at line 22
+Underfull \hbox (badness 10000) detected at line 51
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 25
+Underfull \hbox (badness 10000) detected at line 54
+[][][]
+ []
+
+) (./errors_8h_source.tex
+
+[45]) (./logger_8cpp.tex <./logger_8cpp__incl.pdf>
+<logger_8cpp__incl.pdf, id=1693, 538.01pt x 209.78375pt>
+File: logger_8cpp__incl.pdf Graphic file (type pdf)
+<use logger_8cpp__incl.pdf>
+Package pdftex.def Info: logger_8cpp__incl.pdf  used on input line 18.
+(pdftex.def)             Requested size: 350.0pt x 136.47304pt.
+
+Underfull \hbox (badness 10000) detected at line 26
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 28
+Underfull \hbox (badness 10000) detected at line 29
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 31
+Underfull \hbox (badness 10000) detected at line 32
 [][][]
  []
 
-
-Underfull \hbox (badness 10000) detected at line 34
-[][][]
- []
-
-) (./data__processor_8h.tex <./data__processor_8h__incl.pdf>
-<data__processor_8h__incl.pdf, id=1567, 179.67125pt x 154.5775pt>
-File: data__processor_8h__incl.pdf Graphic file (type pdf)
-<use data__processor_8h__incl.pdf>
-Package pdftex.def Info: data__processor_8h__incl.pdf  used on input line 14.
-(pdftex.def)             Requested size: 179.0pt x 154.01102pt.
-
-
-[41] <./data__processor_8h__dep__incl.pdf>
-<data__processor_8h__dep__incl.pdf, id=1582, 312.16624pt x 209.78375pt>
-File: data__processor_8h__dep__incl.pdf Graphic file (type pdf)
-<use data__processor_8h__dep__incl.pdf>
-Package pdftex.def Info: data__processor_8h__dep__incl.pdf  used on input line 
-22.
-(pdftex.def)             Requested size: 311.0pt x 209.00536pt.
 
 Underfull \hbox (badness 10000) detected at line 35
 [][][]
@@ -1614,7 +1742,74 @@ Underfull \hbox (badness 10000) detected at line 35
 
 
 
-[42]
+[46]
+Underfull \hbox (badness 10000) detected at line 38
+[][][]
+ []
+
+) (./logger_8h.tex <./logger_8h__incl.pdf>
+<logger_8h__incl.pdf, id=1708, 198.7425pt x 154.5775pt>
+File: logger_8h__incl.pdf Graphic file (type pdf)
+<use logger_8h__incl.pdf>
+Package pdftex.def Info: logger_8h__incl.pdf  used on input line 14.
+(pdftex.def)             Requested size: 198.0pt x 154.00394pt.
+ <./logger_8h__dep__incl.pdf>
+<logger_8h__dep__incl.pdf, id=1716, 269.005pt x 209.78375pt>
+File: logger_8h__dep__incl.pdf Graphic file (type pdf)
+<use logger_8h__dep__incl.pdf>
+Package pdftex.def Info: logger_8h__dep__incl.pdf  used on input line 21.
+(pdftex.def)             Requested size: 268.0pt x 209.00215pt.
+
+
+[47]
+Underfull \hbox (badness 10000) detected at line 34
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 37
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 40
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 43
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 46
+[][][]
+ []
+
+) (./logger_8h_source.tex) (./main_8cpp.tex <./main_8cpp__incl.pdf>
+<main_8cpp__incl.pdf, id=1741, 803.0pt x 320.19624pt>
+File: main_8cpp__incl.pdf Graphic file (type pdf)
+<use main_8cpp__incl.pdf>
+Package pdftex.def Info: main_8cpp__incl.pdf  used on input line 16.
+(pdftex.def)             Requested size: 350.0pt x 139.56273pt.
+
+
+[48]
+Underfull \hbox (badness 10000) detected at line 29
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 32
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 35
+[][][]
+ []
+
+
 Underfull \hbox (badness 10000) detected at line 38
 [][][]
  []
@@ -1624,97 +1819,94 @@ Underfull \hbox (badness 10000) detected at line 41
 [][][]
  []
 
+) (./server_8cpp.tex
 
-Underfull \hbox (badness 10000) detected at line 44
+[49] <./server_8cpp__incl.pdf>
+<server_8cpp__incl.pdf, id=1765, 1324.95pt x 320.19624pt>
+File: server_8cpp__incl.pdf Graphic file (type pdf)
+<use server_8cpp__incl.pdf>
+Package pdftex.def Info: server_8cpp__incl.pdf  used on input line 22.
+(pdftex.def)             Requested size: 350.0pt x 84.58287pt.
+
+Underfull \hbox (badness 10000) detected at line 30
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 47
-[][][]
- []
-
-) (./data__processor_8h_source.tex) (./errors_8cpp.tex <./errors_8cpp__incl.pdf
->
-<errors_8cpp__incl.pdf, id=1602, 208.78pt x 209.78375pt>
-File: errors_8cpp__incl.pdf Graphic file (type pdf)
-<use errors_8cpp__incl.pdf>
-Package pdftex.def Info: errors_8cpp__incl.pdf  used on input line 14.
-(pdftex.def)             Requested size: 208.0pt x 209.01176pt.
-
-
-[43]
-Underfull \hbox (badness 10000) detected at line 22
+Underfull \hbox (badness 10000) detected at line 33
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 25
+Underfull \hbox (badness 10000) detected at line 36
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 28
+Underfull \hbox (badness 10000) detected at line 39
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 31
+Underfull \hbox (badness 10000) detected at line 42
+[][][]
+ []
+
+) (./server_8h.tex
+
+[50] <./server_8h__incl.pdf>
+<server_8h__incl.pdf, id=1779, 680.5425pt x 264.99pt>
+File: server_8h__incl.pdf Graphic file (type pdf)
+<use server_8h__incl.pdf>
+Package pdftex.def Info: server_8h__incl.pdf  used on input line 19.
+(pdftex.def)             Requested size: 350.0pt x 136.28336pt.
+ <./server_8h__dep__incl.pdf>
+<server_8h__dep__incl.pdf, id=1787, 228.855pt x 154.5775pt>
+File: server_8h__dep__incl.pdf Graphic file (type pdf)
+<use server_8h__dep__incl.pdf>
+Package pdftex.def Info: server_8h__dep__incl.pdf  used on input line 26.
+(pdftex.def)             Requested size: 228.0pt x 154.0063pt.
+
+Underfull \hbox (badness 10000) detected at line 39
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 34
-[][][]
- []
 
-) (./errors_8h.tex <./errors_8h__incl.pdf>
-<errors_8h__incl.pdf, id=1618, 208.78pt x 154.5775pt>
-File: errors_8h__incl.pdf Graphic file (type pdf)
-<use errors_8h__incl.pdf>
-Package pdftex.def Info: errors_8h__incl.pdf  used on input line 15.
-(pdftex.def)             Requested size: 208.0pt x 154.00865pt.
- <./errors_8h__dep__incl.pdf>
-<errors_8h__dep__incl.pdf, id=1626, 895.345pt x 154.5775pt>
-File: errors_8h__dep__incl.pdf Graphic file (type pdf)
-<use errors_8h__dep__incl.pdf>
-Package pdftex.def Info: errors_8h__dep__incl.pdf  used on input line 23.
-(pdftex.def)             Requested size: 350.0pt x 60.42648pt.
-
-
-[44]
-Underfull \hbox (badness 10000) detected at line 44
+[51]
+Underfull \hbox (badness 10000) detected at line 42
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 47
+Underfull \hbox (badness 10000) detected at line 45
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 50
+Underfull \hbox (badness 10000) detected at line 48
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 53
+Underfull \hbox (badness 10000) detected at line 51
 [][][]
  []
 
+) (./server_8h_source.tex) (./user__database_8cpp.tex <./user__database_8cpp__i
+ncl.pdf>
+<user__database_8cpp__incl.pdf, id=1825, 403.5075pt x 209.78375pt>
+File: user__database_8cpp__incl.pdf Graphic file (type pdf)
+<use user__database_8cpp__incl.pdf>
+Package pdftex.def Info: user__database_8cpp__incl.pdf  used on input line 16.
+(pdftex.def)             Requested size: 350.0pt x 181.96619pt.
 
-Underfull \hbox (badness 10000) detected at line 56
+
+[52]
+Underfull \hbox (badness 10000) detected at line 24
 [][][]
  []
 
-) (./errors_8h_source.tex
-
-[45]) (./logger_8cpp.tex <./logger_8cpp__incl.pdf>
-<logger_8cpp__incl.pdf, id=1669, 538.01pt x 209.78375pt>
-File: logger_8cpp__incl.pdf Graphic file (type pdf)
-<use logger_8cpp__incl.pdf>
-Package pdftex.def Info: logger_8cpp__incl.pdf  used on input line 19.
-(pdftex.def)             Requested size: 350.0pt x 136.47304pt.
 
 Underfull \hbox (badness 10000) detected at line 27
 [][][]
@@ -1735,61 +1927,69 @@ Underfull \hbox (badness 10000) detected at line 36
 [][][]
  []
 
+) (./user__database_8h.tex <./user__database_8h__incl.pdf>
+<user__database_8h__incl.pdf, id=1838, 180.675pt x 154.5775pt>
+File: user__database_8h__incl.pdf Graphic file (type pdf)
+<use user__database_8h__incl.pdf>
+Package pdftex.def Info: user__database_8h__incl.pdf  used on input line 14.
+(pdftex.def)             Requested size: 180.0pt x 154.00159pt.
 
 
-[46]
-Underfull \hbox (badness 10000) detected at line 39
-[][][]
- []
-
-) (./logger_8h.tex <./logger_8h__incl.pdf>
-<logger_8h__incl.pdf, id=1684, 198.7425pt x 154.5775pt>
-File: logger_8h__incl.pdf Graphic file (type pdf)
-<use logger_8h__incl.pdf>
-Package pdftex.def Info: logger_8h__incl.pdf  used on input line 15.
-(pdftex.def)             Requested size: 198.0pt x 154.00394pt.
- <./logger_8h__dep__incl.pdf>
-<logger_8h__dep__incl.pdf, id=1692, 269.005pt x 209.78375pt>
-File: logger_8h__dep__incl.pdf Graphic file (type pdf)
-<use logger_8h__dep__incl.pdf>
-Package pdftex.def Info: logger_8h__dep__incl.pdf  used on input line 23.
-(pdftex.def)             Requested size: 268.0pt x 209.00215pt.
+[53] <./user__database_8h__dep__incl.pdf>
+<user__database_8h__dep__incl.pdf, id=1852, 365.365pt x 264.99pt>
+File: user__database_8h__dep__incl.pdf Graphic file (type pdf)
+<use user__database_8h__dep__incl.pdf>
+Package pdftex.def Info: user__database_8h__dep__incl.pdf  used on input line 2
+1.
+(pdftex.def)             Requested size: 350.0pt x 253.85782pt.
 
 
-[47]
-Underfull \hbox (badness 10000) detected at line 36
+[54]
+Underfull \hbox (badness 10000) detected at line 34
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 39
+Underfull \hbox (badness 10000) detected at line 37
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 42
+Underfull \hbox (badness 10000) detected at line 40
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 45
+Underfull \hbox (badness 10000) detected at line 43
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 48
+Underfull \hbox (badness 10000) detected at line 46
 [][][]
  []
 
-) (./logger_8h_source.tex) (./main_8cpp.tex <./main_8cpp__incl.pdf>
-<main_8cpp__incl.pdf, id=1717, 803.0pt x 320.19624pt>
-File: main_8cpp__incl.pdf Graphic file (type pdf)
-<use main_8cpp__incl.pdf>
-Package pdftex.def Info: main_8cpp__incl.pdf  used on input line 17.
-(pdftex.def)             Requested size: 350.0pt x 139.56273pt.
+) (./user__database_8h_source.tex) (./user__interface_8cpp.tex <./user__interfa
+ce_8cpp__incl.pdf>
+<user__interface_8cpp__incl.pdf, id=1876, 495.8525pt x 209.78375pt>
+File: user__interface_8cpp__incl.pdf Graphic file (type pdf)
+<use user__interface_8cpp__incl.pdf>
+Package pdftex.def Info: user__interface_8cpp__incl.pdf  used on input line 16.
+
+(pdftex.def)             Requested size: 350.0pt x 148.0768pt.
 
 
-[48]
+[55]
+Underfull \hbox (badness 10000) detected at line 24
+[][][]
+ []
+
+
+Underfull \hbox (badness 10000) detected at line 27
+[][][]
+ []
+
+
 Underfull \hbox (badness 10000) detected at line 30
 [][][]
  []
@@ -1804,240 +2004,45 @@ Underfull \hbox (badness 10000) detected at line 36
 [][][]
  []
 
-
-Underfull \hbox (badness 10000) detected at line 39
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 42
-[][][]
- []
-
-) (./server_8cpp.tex
-
-[49] <./server_8cpp__incl.pdf>
-<server_8cpp__incl.pdf, id=1741, 1324.95pt x 320.19624pt>
-File: server_8cpp__incl.pdf Graphic file (type pdf)
-<use server_8cpp__incl.pdf>
-Package pdftex.def Info: server_8cpp__incl.pdf  used on input line 23.
-(pdftex.def)             Requested size: 350.0pt x 84.58287pt.
-
-Underfull \hbox (badness 10000) detected at line 31
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 34
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 37
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 40
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 43
-[][][]
- []
-
-) (./server_8h.tex
-
-[50] <./server_8h__incl.pdf>
-<server_8h__incl.pdf, id=1755, 680.5425pt x 264.99pt>
-File: server_8h__incl.pdf Graphic file (type pdf)
-<use server_8h__incl.pdf>
-Package pdftex.def Info: server_8h__incl.pdf  used on input line 20.
-(pdftex.def)             Requested size: 350.0pt x 136.28336pt.
- <./server_8h__dep__incl.pdf>
-<server_8h__dep__incl.pdf, id=1763, 228.855pt x 154.5775pt>
-File: server_8h__dep__incl.pdf Graphic file (type pdf)
-<use server_8h__dep__incl.pdf>
-Package pdftex.def Info: server_8h__dep__incl.pdf  used on input line 28.
-(pdftex.def)             Requested size: 228.0pt x 154.0063pt.
-
-Underfull \hbox (badness 10000) detected at line 41
-[][][]
- []
-
-
-
-[51]
-Underfull \hbox (badness 10000) detected at line 44
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 47
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 50
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 53
-[][][]
- []
-
-) (./server_8h_source.tex) (./user__database_8cpp.tex <./user__database_8cpp__i
-ncl.pdf>
-<user__database_8cpp__incl.pdf, id=1799, 403.5075pt x 209.78375pt>
-File: user__database_8cpp__incl.pdf Graphic file (type pdf)
-<use user__database_8cpp__incl.pdf>
-Package pdftex.def Info: user__database_8cpp__incl.pdf  used on input line 17.
-(pdftex.def)             Requested size: 350.0pt x 181.96619pt.
-
-
-[52]
-Underfull \hbox (badness 10000) detected at line 25
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 28
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 31
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 34
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 37
-[][][]
- []
-
-) (./user__database_8h.tex <./user__database_8h__incl.pdf>
-<user__database_8h__incl.pdf, id=1813, 180.675pt x 154.5775pt>
-File: user__database_8h__incl.pdf Graphic file (type pdf)
-<use user__database_8h__incl.pdf>
-Package pdftex.def Info: user__database_8h__incl.pdf  used on input line 15.
-(pdftex.def)             Requested size: 180.0pt x 154.00159pt.
-
-
-[53] <./user__database_8h__dep__incl.pdf>
-<user__database_8h__dep__incl.pdf, id=1827, 365.365pt x 264.99pt>
-File: user__database_8h__dep__incl.pdf Graphic file (type pdf)
-<use user__database_8h__dep__incl.pdf>
-Package pdftex.def Info: user__database_8h__dep__incl.pdf  used on input line 2
-3.
-(pdftex.def)             Requested size: 350.0pt x 253.85782pt.
-
-
-[54]
-Underfull \hbox (badness 10000) detected at line 36
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 39
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 42
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 45
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 48
-[][][]
- []
-
-) (./user__database_8h_source.tex) (./user__interface_8cpp.tex <./user__interfa
-ce_8cpp__incl.pdf>
-<user__interface_8cpp__incl.pdf, id=1851, 495.8525pt x 209.78375pt>
-File: user__interface_8cpp__incl.pdf Graphic file (type pdf)
-<use user__interface_8cpp__incl.pdf>
-Package pdftex.def Info: user__interface_8cpp__incl.pdf  used on input line 17.
-
-(pdftex.def)             Requested size: 350.0pt x 148.0768pt.
-
-
-[55]
-Underfull \hbox (badness 10000) detected at line 25
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 28
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 31
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 34
-[][][]
- []
-
-
-Underfull \hbox (badness 10000) detected at line 37
-[][][]
- []
-
 ) (./user__interface_8h.tex <./user__interface_8h__incl.pdf>
-<user__interface_8h__incl.pdf, id=1865, 175.65625pt x 154.5775pt>
+<user__interface_8h__incl.pdf, id=1890, 175.65625pt x 154.5775pt>
 File: user__interface_8h__incl.pdf Graphic file (type pdf)
 <use user__interface_8h__incl.pdf>
-Package pdftex.def Info: user__interface_8h__incl.pdf  used on input line 14.
+Package pdftex.def Info: user__interface_8h__incl.pdf  used on input line 13.
 (pdftex.def)             Requested size: 175.0pt x 154.01102pt.
 
 
 [56] <./user__interface_8h__dep__incl.pdf>
-<user__interface_8h__dep__incl.pdf, id=1879, 322.20375pt x 209.78375pt>
+<user__interface_8h__dep__incl.pdf, id=1904, 322.20375pt x 209.78375pt>
 File: user__interface_8h__dep__incl.pdf Graphic file (type pdf)
 <use user__interface_8h__dep__incl.pdf>
 Package pdftex.def Info: user__interface_8h__dep__incl.pdf  used on input line 
-22.
+20.
 (pdftex.def)             Requested size: 321.0pt x 209.00856pt.
 
-Underfull \hbox (badness 10000) detected at line 37
+Underfull \hbox (badness 10000) detected at line 35
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 40
+Underfull \hbox (badness 10000) detected at line 38
 [][][]
  []
 
 
 
 [57]
-Underfull \hbox (badness 10000) detected at line 43
+Underfull \hbox (badness 10000) detected at line 41
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 46
+Underfull \hbox (badness 10000) detected at line 44
 [][][]
  []
 
 
-Underfull \hbox (badness 10000) detected at line 49
+Underfull \hbox (badness 10000) detected at line 47
 [][][]
  []
 
@@ -2072,13 +2077,13 @@ L3 programming layer <2025-01-18>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `refman.out' has not changed.
-(rerunfilecheck)             Checksum: 1096D1FD9CCE90AF7F17696809256CCD;29342.
+(rerunfilecheck)             Checksum: D9F7A6D05BCF18DE9D1139A084E914A3;29738.
  ) 
 Here is how much of TeX's memory you used:
- 21390 strings out of 474652
- 354203 string characters out of 5758084
- 778635 words of memory out of 5000000
- 43558 multiletter control sequences out of 15000+600000
+ 21406 strings out of 474652
+ 354561 string characters out of 5758084
+ 779317 words of memory out of 5000000
+ 43566 multiletter control sequences out of 15000+600000
  576869 words of font info for 75 fonts, out of 8000000 for 9000
  430 hyphenation exceptions out of 8191
  101i,16n,117p,617b,768s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -2095,10 +2100,10 @@ texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-d
 ist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fo
 nts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/urw/helvetic/uhvr8a.pfb>
-Output written on refman.pdf (66 pages, 522708 bytes).
+Output written on refman.pdf (66 pages, 527951 bytes).
 PDF statistics:
- 2657 PDF objects out of 2984 (max. 8388607)
- 1943 compressed objects within 20 object streams
- 417 named destinations out of 1000 (max. 500000)
- 1426 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 2692 PDF objects out of 2984 (max. 8388607)
+ 1971 compressed objects within 20 object streams
+ 425 named destinations out of 1000 (max. 500000)
+ 1442 words of extra memory for PDF output out of 10000 (max. 10000000)
 

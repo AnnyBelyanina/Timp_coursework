@@ -22,7 +22,9 @@ void \mbox{\hyperlink{classServer_a7eac07d2582fa01c2671362efa955b31}{start}} ()
 \begin{DoxyCompactItemize}
 \item 
 void \mbox{\hyperlink{classServer_a26c39a526718763d7daa45e973a18bc3}{accept\+Client}} (int client\+Socket)
-\begin{DoxyCompactList}\small\item\em Обслуживание подключенного клиента. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Обслуживание подключенного клиента. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classServer_a430c9d23ed30954dbb66f76f6e0a6168}{read\+Auth\+Message}} (int client\+Socket)
+\begin{DoxyCompactList}\small\item\em Читает аутентификационное сообщение от клиента целиком \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Закрытые данные}
 \begin{DoxyCompactItemize}
 \item 
@@ -100,6 +102,31 @@ std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classDataProcessor}{Data\+Processor}}
 {\em \doxylink{classAuthError}{Auth\+Error}} & при ошибках аутентификации. \\
 \hline
 \end{DoxyExceptions}
+\Hypertarget{classServer_a430c9d23ed30954dbb66f76f6e0a6168}\label{classServer_a430c9d23ed30954dbb66f76f6e0a6168} 
+\index{Server@{Server}!readAuthMessage@{readAuthMessage}}
+\index{readAuthMessage@{readAuthMessage}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{readAuthMessage()}{readAuthMessage()}}
+{\footnotesize\ttfamily std\+::string Server\+::read\+Auth\+Message (\begin{DoxyParamCaption}\item[{int}]{client\+Socket }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Читает аутентификационное сообщение от клиента целиком 
+
+Использует метод удвоения буфера с MSG\+\_\+\+PEEK для чтения всего сообщения аутентификации из сокета. Поддерживает логины переменной длины, так как не предполагает фиксированный размер.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em client\+Socket} & Дескриптор сокета клиента \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+std\+::string Полное аутентификационное сообщение 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classNetworkError}{Network\+Error}} & При ошибке чтения из сокета \\
+\hline
+\end{DoxyExceptions}
 \Hypertarget{classServer_a7eac07d2582fa01c2671362efa955b31}\label{classServer_a7eac07d2582fa01c2671362efa955b31} 
 \index{Server@{Server}!start@{start}}
 \index{start@{start}!Server@{Server}}
@@ -115,7 +142,9 @@ std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classDataProcessor}{Data\+Processor}}
 {\em \doxylink{classNetworkError}{Network\+Error}} & при ошибках создания или привязки сокета. \\
 \hline
 \end{DoxyExceptions}
+Обработка ошибки привязки сокета
 
+При невозможности занять порт (например, порт \texorpdfstring{$<$}{<} 1024 без прав суперпользователя или порт уже занят) ошибка записывается в журнал работы программы перед выбросом исключения.
 
 \doxysubsection{Данные класса}
 \Hypertarget{classServer_abcdbd62dbe35c0eee342590179a834c1}\label{classServer_abcdbd62dbe35c0eee342590179a834c1} 
